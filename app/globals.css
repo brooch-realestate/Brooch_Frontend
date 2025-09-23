@@ -1,4 +1,5 @@
 @import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Namian:wght@300;400;500;600;700&display=swap');
 
 :root {
   --background: #ffffff;
@@ -44,6 +45,9 @@
   --color-background: var(--background);
   --color-foreground: var(--foreground);
   
+  /* Font Family */
+  --font-sans: 'Namian', system-ui, -apple-system, sans-serif;
+  
   /* Primary Colors */
   --color-primary-100: var(--primary-100);
   --color-primary-300: var(--primary-300);
@@ -83,5 +87,5 @@
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: 'Namian', system-ui, -apple-system, sans-serif;
 }
