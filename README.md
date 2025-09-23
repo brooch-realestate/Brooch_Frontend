@@ -1,4 +1,75 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Brooch Frontend
+
+This is the frontend application for Brooch, built with Next.js 15 and featuring a custom color system with Tailwind CSS v4.
+
+## Brooch Color System
+
+This project implements a comprehensive color system with four main color families:
+
+- **Royal Purple (Primary)** - `#74006F` - Main brand color for primary actions and branding
+- **Teal (Secondary)** - `#1b7979` - Supporting color for balance and calm elements  
+- **Sun Gold (Tertiary)** - `#f2c75b` - Warm accent color for highlights and call-to-actions
+- **Blush Pink (Accent)** - `#fcdf31` - Special accent for decorative elements
+
+Each color family includes 5 shades (100, 300, 500, 700, 900) for versatile design applications.
+
+### Quick Start
+
+```bash
+npm run dev
+```
+
+Open [http://localhost:3000](http://localhost:3000) to view the application.
+
+### Color System Usage
+
+**Tailwind Classes:**
+```tsx
+className="bg-primary-500"        // Royal purple background
+className="text-secondary-700"    // Dark teal text
+className="border-tertiary-300"   // Light sun gold border
+className="hover:bg-accent-500"   // Blush pink hover state
+```
+
+**CSS Variables:**
+```css
+color: var(--primary-500);           // Royal purple
+background: var(--secondary-100);    // Light teal
+border-color: var(--tertiary-700);   // Medium sun gold
+```
+
+### Project Structure
+
+```
+app/
+  ├── page.tsx              # Homepage showcasing the color system
+  ├── colors/               # Complete color palette reference
+  ├── components/           # UI components demo page
+  └── globals.css           # Color system definitions
+
+components/
+  └── ui/
+      └── BroochComponents.tsx  # Reusable themed components
+
+types/
+  └── colors.ts             # TypeScript definitions for colors
+
+COLORS.md                   # Detailed color system documentation
+```
+
+### Available Routes
+
+- `/` - Homepage with color system overview
+- `/colors` - Interactive color palette reference  
+- `/components` - Pre-built component examples
+
+### Development
+
+This project uses:
+- **Next.js 15** with App Router and Turbopack
+- **Tailwind CSS v4** with custom color system
+- **TypeScript** for type safety
+- **React 19** for UI components
 
 ## Getting Started
 
@@ -8,17 +79,15 @@ First, run the development server:
 npm run dev
 # or
 yarn dev
-# or
+# or  
 pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+The application will be available at [http://localhost:3000](http://localhost:3000).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Color Documentation
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+See `COLORS.md` for comprehensive documentation of the Brooch color system, including usage guidelines, accessibility notes, and design patterns.
 
 ## Learn More
 
