@@ -3,21 +3,21 @@ import Link from 'next/link';
 
 export default function LoginPage() {
   return (
-    <div className="min-h-screen bg-gradient-to-br from-primary-100 via-accent-100 to-tertiary-100 flex items-center justify-center p-4 relative overflow-hidden">
+    <div className="min-h-screen bg-accent-100 flex items-center justify-center p-4 relative overflow-hidden">
       {/* Decorative shapes */}
       {/* Top-left purple triangle */}
       <div className="absolute top-0 left-0">
-        <div className="w-0 h-0 border-l-[120px] border-l-primary-300 border-b-[120px] border-b-transparent"></div>
+        <div className="w-0 h-0 border-l-[120px] border-l-tertiary-100 border-b-[120px] border-b-transparent"></div>
       </div>
       
       {/* Bottom-right yellow triangle */}
-      <div className="absolute bottom-0 right-0">
-        <div className="w-0 h-0 border-r-[150px] border-r-tertiary-500 border-t-[150px] border-t-transparent"></div>
+      <div className="absolute bottom-8 right-0">
+        <div className="w-0 h-0 border-r-[150px] border-r-tertiary-500 border-t-[75px] border-t-transparent border-b-[75px] border-b-transparent"></div>
       </div>
       
       {/* Bottom-left pink triangle */}
-      <div className="absolute bottom-0 left-0">
-        <div className="w-0 h-0 border-l-[100px] border-l-accent-300 border-t-[100px] border-t-transparent"></div>
+      <div className="absolute bottom-40 left-0">
+        <div className="w-0 h-0 border-l-[50px] border-l-primary-500 border-t-[30px] border-t-transparent border-b-[30px] border-b-transparent"></div>
       </div>
       
       {/* Login Card */}
