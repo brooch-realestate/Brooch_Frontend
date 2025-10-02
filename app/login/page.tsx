@@ -23,23 +23,26 @@ export default function LoginPage() {
       {/* Login Card */}
       <div className="bg-white rounded-2xl shadow-xl p-8 w-full max-w-md">
         {/* Logo */}
-        <div className="text-center mb-8">
-          <div className="flex items-center justify-center gap-2 mb-2">
-            <div className="w-8 h-8 bg-tertiary-500 rounded-lg flex items-center justify-center">
-              <span className="text-white font-bold text-sm">🏠</span>
-            </div>
-            <span className="text-2xl font-bold text-primary-500">Brooch</span>
+        <div className="text-left mb-8">
+          <div className="flex items-center justify-start mb-2">
+            <Image 
+              src="/Brooch logo.png" 
+              alt="Brooch Logo" 
+              width={120} 
+              height={40}
+              className="h-10 w-auto"
+            />
           </div>
         </div>
 
         {/* Header */}
-        <div className="text-center mb-6">
+        <div className="text-left mb-6">
           <h1 className="text-2xl font-semibold text-gray-800 mb-2">
             Login to your account
           </h1>
           <p className="text-gray-600">
             Don't have an account?{' '}
-            <Link href="/signup" className="text-tertiary-700 font-medium hover:text-tertiary-500">
+            <Link href="/signup" className="text-gray-800 font-medium hover:text-tertiary-500">
               Create Account
             </Link>
           </p>
@@ -48,7 +51,7 @@ export default function LoginPage() {
         {/* Google Login Button */}
         <button className="w-full flex items-center justify-center gap-3 bg-white border border-gray-300 rounded-lg py-3 px-4 mb-6 hover:bg-gray-50 transition-colors">
           <Image 
-            src="/Icons.svg" 
+            src="/google_logo.svg" 
             alt="Google" 
             width={20} 
             height={20}
@@ -101,7 +104,7 @@ export default function LoginPage() {
               />
               <span className="text-gray-600">Remember me</span>
             </label>
-            <Link href="/forgot-password" className="text-tertiary-700 hover:text-tertiary-500 font-medium">
+            <Link href="/forgot-password" className="text-secondary-500 hover:text-tertiary-500 font-medium">
               Forgot Password?
             </Link>
           </div>
