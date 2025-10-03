@@ -11,12 +11,20 @@ export default function Home() {
           <p className="text-xl text-secondary-700 mb-8">
             Real Estate Platform
           </p>
-          <Link 
-            href="/login"
-            className="bg-primary-500 text-white px-8 py-3 rounded-lg font-medium hover:bg-primary-700 transition-colors"
-          >
-            Login to Your Account
-          </Link>
+          <div className="flex gap-4 justify-center">
+            <Link 
+              href="/login"
+              className="bg-primary-500 text-white px-8 py-3 rounded-lg font-medium hover:bg-primary-700 transition-colors"
+            >
+              Login to Your Account
+            </Link>
+            <Link 
+              href="/user-type"
+              className="bg-secondary-500 text-white px-8 py-3 rounded-lg font-medium hover:bg-secondary-700 transition-colors"
+            >
+              Create Account
+            </Link>
+          </div>
         </div>
       </main>
     </div>
