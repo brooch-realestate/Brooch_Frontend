@@ -9,7 +9,7 @@ export default function AuthFlowLayout({
     <div className="min-h-screen bg-white flex">
       {/* Left Side - Form Container */}
       <div className="w-full lg:w-1/2 flex items-center justify-center p-8">
-        <div className="w-full max-w-md">
+        <div className="w-full max-w-lg">
           {/* Brooch Logo */}
           <div className="text-left mb-8 w-full">
             <Image 
