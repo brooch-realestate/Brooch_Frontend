@@ -30,7 +30,7 @@ export default function LoginPage() {
               alt="Brooch Logo" 
               width={120} 
               height={40}
-              className="h-10 w-auto"
+              className="h-15 w-auto"
             />
           </div>
         </div>
@@ -55,7 +55,7 @@ export default function LoginPage() {
             alt="Google" 
             width={20} 
             height={20}
-            className="w-5 h-5"
+            className="w-5 h-7"
           />
           <span className="text-gray-700 font-medium">Google</span>
         </button>

@@ -11,13 +11,13 @@ export default function AuthFlowLayout({
       <div className="w-full lg:w-1/2 flex items-center justify-center p-8">
         <div className="w-full max-w-md">
           {/* Brooch Logo */}
-          <div className="text-left mb-8">
+          <div className="text-left mb-8 w-full">
             <Image 
               src="/Brooch logo.png" 
               alt="Brooch Logo" 
               width={120} 
               height={40}
-              className="h-10 w-auto mx-auto"
+              className="h-15 w-auto"
             />
           </div>
           

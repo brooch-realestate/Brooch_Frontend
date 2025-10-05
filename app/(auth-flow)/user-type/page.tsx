@@ -4,12 +4,12 @@ export default function UserTypePage() {
   return (
     <>
       {/* Header */}
-      <div className="text-center mb-8">
-        <h1 className="text-3xl font-bold text-primary-500 mb-4">
-          Choose Your Account Type
+      <div className="text-left mb-8">
+        <h1 className="text-3xl font-bold text-gray-900 mb-4">
+          Who are you?
         </h1>
         <p className="text-gray-600">
-          Select the type of account that best describes you
+          Before we begin we need some small details.
         </p>
       </div>
 
