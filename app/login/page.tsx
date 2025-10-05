@@ -3,25 +3,39 @@ import Link from 'next/link';
 
 export default function LoginPage() {
   return (
-    <div className="min-h-screen bg-accent-100 flex items-center justify-center p-4 relative overflow-hidden">
-      {/* Decorative shapes */}
+    <div className="min-h-screen relative flex items-center justify-center p-4 overflow-hidden">
+      {/* Background for medium and below - login-background.png */}
+      <div className="absolute inset-0 z-0 lg:hidden">
+        <Image 
+          src="/login-background.png" 
+          alt="Login Background" 
+          fill
+          className="object-cover"
+          priority
+        />
+      </div>
+
+      {/* Background for large screens and up - accent color with shapes */}
+      <div className="hidden lg:block absolute inset-0 z-0 bg-accent-100"></div>
+      
+      {/* Decorative shapes - only on large screens */}
       {/* Top-left purple triangle */}
-      <div className="absolute top-0 left-0">
+      <div className="hidden lg:block absolute top-0 left-0">
         <div className="w-0 h-0 border-l-[120px] border-l-tertiary-100 border-b-[120px] border-b-transparent"></div>
       </div>
       
       {/* Bottom-right yellow triangle */}
-      <div className="absolute bottom-8 right-0">
+      <div className="hidden lg:block absolute bottom-8 right-0">
         <div className="w-0 h-0 border-r-[150px] border-r-tertiary-500 border-t-[75px] border-t-transparent border-b-[75px] border-b-transparent"></div>
       </div>
       
       {/* Bottom-left pink triangle */}
-      <div className="absolute bottom-40 left-0">
+      <div className="hidden lg:block absolute bottom-40 left-0">
         <div className="w-0 h-0 border-l-[50px] border-l-primary-500 border-t-[30px] border-t-transparent border-b-[30px] border-b-transparent"></div>
       </div>
       
       {/* Login Card */}
-      <div className="bg-white rounded-2xl shadow-xl p-8 w-full max-w-md">
+      <div className="bg-white rounded-2xl shadow-xl p-8 w-full max-w-md relative z-10">
         {/* Logo */}
         <div className="text-left mb-8">
           <div className="flex items-center justify-start mb-2">

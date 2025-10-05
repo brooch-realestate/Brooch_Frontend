@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import Image from 'next/image';
 
 export default function UserTypePage() {
   return (
@@ -20,15 +21,21 @@ export default function UserTypePage() {
           className="w-full block p-6 border-2 border-gray-200 rounded-xl hover:border-primary-500 hover:bg-primary-50 transition-all group"
         >
           <div className="flex items-center gap-4">
-            <div className="w-12 h-12 bg-primary-100 rounded-lg flex items-center justify-center group-hover:bg-primary-200 transition-colors">
-              <span className="text-2xl">🏠</span>
+            <div className="w-12 h-12 bg-tertiary-100 rounded-full flex items-center justify-center group-hover:bg-primary-200 transition-colors">
+              <Image 
+                src="/user-type-icon1.svg" 
+                alt="Property Icon" 
+                width={24} 
+                height={24}
+                className="w-6 h-6"
+              />
             </div>
             <div className="text-left">
               <h3 className="text-lg font-semibold text-gray-800 group-hover:text-primary-700">
-                Property Buyer
+                I'm looking for property
               </h3>
               <p className="text-gray-600 text-sm">
-                Looking to buy your dream home
+                Browse, search homes, apartments, and lands you love.
               </p>
             </div>
           </div>
