@@ -1,92 +1,153 @@
 @import url('https://fonts.googleapis.com/css2?family=Namian:wght@300;400;500;600;700&display=swap');
 @import "tailwindcss";
+@import "tw-animate-css";
 
+@custom-variant dark (&:is(.dark *));
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
-  
+
   /* Brooch Theme System */
   /* Main Colors */
   --royal-purple-primary-500: #74006F;
   --teal-secondary-60: #1b7979;
   --sun-gold-tertiary-80: #f2c75b;
   --blush-pink-accent-80: #fcdf3;
-  
+
   /* Primary Royal Purple Shades */
   --primary-100: #EBCDEE;
   --primary-300: #9B3696;
   --primary-500: #74006F;
   --primary-700: #5E005A;
   --primary-900: #4A0046;
-  
+
   /* Secondary Teal Shades */
   --secondary-100: #d5f0f0;
   --secondary-300: #5Bafaf;
   --secondary-500: #1b7979;
   --secondary-700: #166060;
   --secondary-900: #0f4c4c;
-  
+
   /* Tertiary Sun Gold Shades */
   --tertiary-100: #FFF5DD;
   --tertiary-300: #F8DC95;
   --tertiary-500: #f2c75b;
   --tertiary-700: #D2A84A;
   --tertiary-900: #B5913F;
-  
+
   /* Accent Blush Pink Shades */
   --accent-100: #FFF4FB;
   --accent-300: #FFE0F7;
   --accent-500: #fcdf3;
   --accent-700: #E5ADD8;
   --accent-900: #D39DCB;
+
+  /* Shadcn Design System - Mapped to Brooch Colors */
+  --radius: 0.625rem;
+  --background: #ffffff;
+  --foreground: #1a1a1a;
+  --card: #ffffff;
+  --card-foreground: #1a1a1a;
+  --popover: #ffffff;
+  --popover-foreground: #1a1a1a;
+  
+  /* Primary = Royal Purple */
+  --primary: var(--primary-500);
+  --primary-foreground: #ffffff;
+  
+  /* Secondary = Light Gray for muted elements */
+  --secondary: #f5f5f5;
+  --secondary-foreground: #1a1a1a;
+  
+  /* Muted = Light backgrounds */
+  --muted: #f9f9f9;
+  --muted-foreground: #6b7280;
+  
+  /* Accent = Blush Pink */
+  --accent: var(--accent-100);
+  --accent-foreground: var(--primary-700);
+  
+  /* Destructive = Red for errors */
+  --destructive: #ef4444;
+  --destructive-foreground: #ffffff;
+  
+  /* Borders and inputs */
+  --border: #e5e7eb;
+  --input: #e5e7eb;
+  --ring: var(--primary-300);
+  
+  /* Chart colors using Brooch palette */
+  --chart-1: var(--primary-500);
+  --chart-2: var(--secondary-500);
+  --chart-3: var(--tertiary-500);
+  --chart-4: var(--accent-500);
+  --chart-5: var(--primary-300);
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  
+
   /* Font Family */
   --font-sans: 'Namian', system-ui, -apple-system, sans-serif;
-  
+
   /* Primary Colors */
   --color-primary-100: var(--primary-100);
   --color-primary-300: var(--primary-300);
   --color-primary-500: var(--primary-500);
   --color-primary-700: var(--primary-700);
   --color-primary-900: var(--primary-900);
-  
+
   /* Secondary Colors */
   --color-secondary-100: var(--secondary-100);
   --color-secondary-300: var(--secondary-300);
   --color-secondary-500: var(--secondary-500);
   --color-secondary-700: var(--secondary-700);
   --color-secondary-900: var(--secondary-900);
-  
+
   /* Tertiary Colors */
   --color-tertiary-100: var(--tertiary-100);
   --color-tertiary-300: var(--tertiary-300);
   --color-tertiary-500: var(--tertiary-500);
   --color-tertiary-700: var(--tertiary-700);
   --color-tertiary-900: var(--tertiary-900);
-  
+
   /* Accent Colors */
   --color-accent-100: var(--accent-100);
   --color-accent-300: var(--accent-300);
   --color-accent-500: var(--accent-500);
   --color-accent-700: var(--accent-700);
   --color-accent-900: var(--accent-900);
-}
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  /* Essential shadcn variables */
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+
+  /* Border radius */
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
   font-family: 'Namian', system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
 }
