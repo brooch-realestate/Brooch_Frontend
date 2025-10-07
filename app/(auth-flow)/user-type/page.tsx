@@ -162,7 +162,7 @@ export default function UserTypePage() {
                     : 'bg-tertiary-100'
                 }`}>
                   <Image 
-                    src="/user-type-icon2.svg" 
+                    src="/user-type-icon1.svg" 
                     alt="Property Icon" 
                     width={24} 
                     height={24}
@@ -215,7 +215,7 @@ export default function UserTypePage() {
                     : 'bg-tertiary-100'
                 }`}>
                   <Image 
-                    src="/user-type-icon2.svg" 
+                    src="/user-type-icon3.svg" 
                     alt="Property Icon" 
                     width={24} 
                     height={24}
@@ -237,7 +237,7 @@ export default function UserTypePage() {
               </div>
               <div className="flex items-center">
                 <div className={`w-5 h-5 rounded-full border-2 flex items-center justify-center ${
-                  selectedUserType === 'developer' 
+                  selectedUserType === 'agent' 
                     ? 'border-primary-500 bg-primary-500' 
                     : 'border-gray-300'
                 }`}>
