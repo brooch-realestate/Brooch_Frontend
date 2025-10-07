@@ -1,4 +1,5 @@
 import Image from 'next/image';
+import AuthRightSideContent from '@/components/auth/AuthRightSideContent';
 
 export default function AuthFlowLayout({
   children,
@@ -9,7 +10,7 @@ export default function AuthFlowLayout({
     <div className="min-h-screen bg-white flex">
       {/* Left Side - Form Container */}
       <div className="w-full lg:w-1/2 flex items-center justify-center p-8">
-        <div className="w-full max-w-lg">
+        <div className="w-full max-w-xl">
           {/* Brooch Logo */}
           <div className="text-left mb-8 w-full">
             <Image 
@@ -28,8 +29,8 @@ export default function AuthFlowLayout({
         </div>
       </div>
 
-      {/* Right Side - Background Image */}
-      <div className="hidden lg:flex lg:w-1/2 items-center justify-center ">
+      {/* Right Side - Background Image with Overlay Content */}
+      <div className="hidden lg:flex lg:w-1/2 items-center justify-center relative">
         <div className="w-full h-full max-h-[800px] relative">
           <Image 
             src="/login-background.png" 
@@ -38,6 +39,11 @@ export default function AuthFlowLayout({
             className="object-contain"
             priority
           />
+          
+          {/* Overlay Content */}
+          <div className="absolute inset-0 z-10">
+            <AuthRightSideContent />
+          </div>
         </div>
       </div>
     </div>
