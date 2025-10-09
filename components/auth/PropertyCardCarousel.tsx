@@ -86,7 +86,7 @@ export default function PropertyCardCarousel() {
 
           {/* Property Features */}
           <div className="flex items-center gap-4 mb-4 text-sm">
-            <div className="flex items-center gap-1 bg-[#F3F3F3] rounded-2xl p-2">
+            <div className="flex items-center gap-1 bg-[#F3F3F3] rounded-2xl p-2 whitespace-nowrap">
               <div className="w-5 h-5 rounded flex items-center justify-center">
                 <Image
                   src="/bed-double.svg"
@@ -97,7 +97,7 @@ export default function PropertyCardCarousel() {
               </div>
               <span>{currentProperty.bedrooms}-bedroom</span>
             </div>
-            <div className="flex items-center gap-1 bg-[#F3F3F3] rounded-2xl p-2">
+            <div className="flex items-center gap-1 bg-[#F3F3F3] rounded-2xl p-2 whitespace-nowrap">
               <div className="w-5 h-5 rounded flex items-center justify-center">
                 <Image
                   src="/bathtub.svg"
@@ -108,7 +108,7 @@ export default function PropertyCardCarousel() {
               </div>
               <span>{currentProperty.bathrooms}-bathroom</span>
             </div>
-            <div className="flex items-center gap-1 bg-[#F3F3F3] rounded-2xl p-3">
+            <div className="flex items-center gap-1 bg-[#F3F3F3] rounded-2xl p-3 whitespace-nowrap">
               <div className="w-5 h-5 rounded flex items-center justify-center">
                 <Image
                   src="/villa-icon.svg"
