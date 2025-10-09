@@ -18,7 +18,7 @@ export default function AuthFlowLayout({
               alt="Brooch Logo" 
               width={120} 
               height={40}
-              className="h-15 w-auto"
+              className="h-15 w-auto" 
             />
           </div>
           
@@ -31,7 +31,7 @@ export default function AuthFlowLayout({
 
       {/* Right Side - Background Image with Overlay Content */}
       <div className="hidden lg:flex lg:w-1/2 items-center justify-center relative">
-        <div className="w-full h-full max-h-[800px] relative">
+        <div className="w-full h-full max-h-[600px] lg:max-h-[700px] xl:max-h-[800px] 2xl:max-h-[900px] relative">
           <Image 
             src="/login-background.png" 
             alt="Brooch Background" 

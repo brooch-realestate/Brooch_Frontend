@@ -12,7 +12,7 @@ export default function AuthRightSideContent() {
           Welcome to Brooch! Let's find your space together
         </h1>
         <p className="text-gray-700 text-xs md:text-sm">
-          Discover your ideal space, whether it's a dream home or a smart investment
+          Discover your ideal space, whether it's a dream home or a smart <br /> investment
         </p>
       </div>
 
@@ -24,7 +24,7 @@ export default function AuthRightSideContent() {
             alt="User testimonial" 
             width={40} 
             height={40}
-            className="w-8 h-8 md:w-10 md:h-10 rounded-full object-cover flex-shrink-0"
+            className="w-8 h-8 md:w-10 md:h-10 rounded-full object-cover flex-shrink-0 mt-5"
           />
           <div className="bg-white/90 backdrop-blur-sm rounded-4xl p-4 md:p-5 text-gray-800 text-xs md:text-sm max-w-[240px] md:max-w-[280px]">
             I love this house! It feels just right. Can't wait to move in
