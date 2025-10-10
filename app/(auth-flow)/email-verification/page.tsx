@@ -1,7 +1,42 @@
+'use client';
+
 import Link from 'next/link';
 import Image from 'next/image';
+import { useState } from 'react';
 
 export default function EmailVerificationPage() {
+  const [code, setCode] = useState(['', '', '', '', '', '']);
+
+  const handleCodeChange = (index: number, value: string) => {
+    if (value.length <= 1 && /^\d*$/.test(value)) {
+      const newCode = [...code];
+      newCode[index] = value;
+      setCode(newCode);
+
+      // Auto-focus next input
+      if (value && index < 5) {
+        const nextInput = document.getElementById(`code-${index + 1}`);
+        nextInput?.focus();
+      }
+    }
+  };
+
+  const handleKeyDown = (index: number, e: React.KeyboardEvent<HTMLInputElement>) => {
+    if (e.key === 'Backspace' && !code[index] && index > 0) {
+      const prevInput = document.getElementById(`code-${index - 1}`);
+      prevInput?.focus();
+    }
+  };
+
+  const handlePaste = (e: React.ClipboardEvent) => {
+    e.preventDefault();
+    const pastedData = e.clipboardData.getData('text').slice(0, 6);
+    if (/^\d+$/.test(pastedData)) {
+      const newCode = pastedData.split('').concat(Array(6 - pastedData.length).fill(''));
+      setCode(newCode.slice(0, 6));
+    }
+  };
+
   return (
     <>
       {/* Header */}
@@ -26,16 +61,26 @@ export default function EmailVerificationPage() {
       <form className="space-y-6">
         {/* Verification Code Input */}
         <div>
-          <label htmlFor="verificationCode" className="block text-sm font-medium text-gray-700 mb-2">
-            Verification Code
-          </label>
-          <input
-            type="text"
-            id="verificationCode"
-            placeholder="Enter 6-digit code"
-            maxLength={6}
-            className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary-500 focus:border-primary-500 outline-none transition-colors text-center text-2xl tracking-widest"
-          />
+          
+          <div className="flex gap-3 justify-between" onPaste={handlePaste}>
+            {code.map((digit, index) => (
+              <input
+                key={index}
+                id={`code-${index}`}
+                type="text"
+                inputMode="numeric"
+                maxLength={1}
+                value={digit}
+                onChange={(e) => handleCodeChange(index, e.target.value)}
+                onKeyDown={(e) => handleKeyDown(index, e)}
+                className="w-full h-20 text-center text-2xl font-semibold border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary-500 focus:border-primary-500 outline-none transition-all duration-200"
+              />
+            ))}
+          </div>
+        </div>
+
+        <div className='text-black'>
+          Resend Available: <Link href="#" className='text-primary-500 font-bold'>Resend OTP</Link>
         </div>
 
         {/* Verify Button */}
@@ -47,25 +92,25 @@ export default function EmailVerificationPage() {
         </Link>
       </form>
 
-      {/* Resend Section */}
-      <div className="text-center mt-8">
-        <p className="text-gray-600 mb-4">
-          Didn't receive the code?
+      {/* Change mail address */}
+      <div className="text-center mt-2">
+        <p className="text-black mb-4">
+          Wrong Mail address ? <span className='text-primary-500 font-bold'>Change mail address </span>
         </p>
-        <button className="text-primary-500 font-medium hover:text-primary-700 transition-colors">
+        {/* <button className="text-primary-500 font-medium hover:text-primary-700 transition-colors">
           Resend verification code
         </button>
         <p className="text-sm text-gray-500 mt-2">
           You can request a new code in 59 seconds
-        </p>
+        </p> */}
       </div>
 
       {/* Footer */}
-      <div className="text-center mt-8">
+      {/* <div className="text-center mt-8">
         <Link href="/account-creation" className="text-gray-500 hover:text-gray-700 font-medium">
           ← Back to account creation
         </Link>
-      </div>
+      </div> */}
     </>
   );
 }
