@@ -135,7 +135,7 @@ export default function UserTypePage() {
                     ? 'border-primary-500 bg-primary-500' 
                     : 'border-gray-300'
                 }`}>
-                  {selectedUserType === 'buyer' && (
+                  {selectedUserType === 'seller' && (
                     <div className="w-2 h-2 bg-white rounded-full"></div>
                   )}
                 </div>
@@ -188,7 +188,7 @@ export default function UserTypePage() {
                     ? 'border-primary-500 bg-primary-500' 
                     : 'border-gray-300'
                 }`}>
-                  {selectedUserType === 'buyer' && (
+                  {selectedUserType === 'developer' && (
                     <div className="w-2 h-2 bg-white rounded-full"></div>
                   )}
                 </div>
@@ -241,7 +241,7 @@ export default function UserTypePage() {
                     ? 'border-primary-500 bg-primary-500' 
                     : 'border-gray-300'
                 }`}>
-                  {selectedUserType === 'buyer' && (
+                  {selectedUserType === 'agent' && (
                     <div className="w-2 h-2 bg-white rounded-full"></div>
                   )}
                 </div>
