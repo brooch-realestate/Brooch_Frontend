@@ -88,7 +88,7 @@ export default function EmailVerificationPage() {
           href="/verification-success"
           className="w-full bg-primary-500 text-white py-3 px-4 rounded-lg font-medium hover:bg-primary-700 transition-colors block text-center"
         >
-          Verify Email
+          Verify
         </Link>
       </form>
 
