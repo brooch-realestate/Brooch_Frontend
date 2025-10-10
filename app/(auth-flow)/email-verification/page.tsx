@@ -1,21 +1,24 @@
 import Link from 'next/link';
+import Image from 'next/image';
 
 export default function EmailVerificationPage() {
   return (
     <>
       {/* Header */}
-      <div className="text-center mb-8">
-        <div className="w-16 h-16 bg-tertiary-500 rounded-full flex items-center justify-center mx-auto mb-4">
-          <span className="text-white text-2xl">📧</span>
+      <div className="text-left mb-8">
+        <div className="flex items-center mb-4">
+          <Image
+            src="/email-verification.svg"
+            alt="Email Verification"
+            width={70}
+            height={74}
+          />
         </div>
-        <h1 className="text-3xl font-bold text-primary-500 mb-4">
-          Verify Your Email
+        <h1 className="text-3xl font-bold mb-4">
+          Verify Your Email Address
         </h1>
         <p className="text-gray-600 mb-2">
-          We've sent a verification code to
-        </p>
-        <p className="text-primary-500 font-medium">
-          john.doe@example.com
+          We've sent an OTP to <span className='font-bold text-gray-900'>forsterIhemezue@gmail</span>. Enter it below to continue
         </p>
       </div>
 
