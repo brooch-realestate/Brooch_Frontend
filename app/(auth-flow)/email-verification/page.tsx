@@ -60,23 +60,20 @@ export default function EmailVerificationPage() {
       {/* Verification Form */}
       <form className="space-y-6">
         {/* Verification Code Input */}
-        <div>
-          
-          <div className="flex gap-3 justify-between" onPaste={handlePaste}>
-            {code.map((digit, index) => (
-              <input
-                key={index}
-                id={`code-${index}`}
-                type="text"
-                inputMode="numeric"
-                maxLength={1}
-                value={digit}
-                onChange={(e) => handleCodeChange(index, e.target.value)}
-                onKeyDown={(e) => handleKeyDown(index, e)}
-                className="w-full h-20 text-center text-2xl font-semibold border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary-500 focus:border-primary-500 outline-none transition-all duration-200"
-              />
-            ))}
-          </div>
+        <div className="flex gap-3 justify-between" onPaste={handlePaste}>
+          {code.map((digit, index) => (
+            <input
+              key={index}
+              id={`code-${index}`}
+              type="text"
+              inputMode="numeric"
+              maxLength={1}
+              value={digit}
+              onChange={(e) => handleCodeChange(index, e.target.value)}
+              onKeyDown={(e) => handleKeyDown(index, e)}
+              className="w-full h-20 text-center text-2xl font-semibold border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary-500 focus:border-primary-500 outline-none transition-all duration-200"
+            />
+          ))}
         </div>
 
         <div className='text-black'>
@@ -97,20 +94,7 @@ export default function EmailVerificationPage() {
         <p className="text-black mb-4">
           Wrong Mail address ? <span className='text-primary-500 font-bold'>Change mail address </span>
         </p>
-        {/* <button className="text-primary-500 font-medium hover:text-primary-700 transition-colors">
-          Resend verification code
-        </button>
-        <p className="text-sm text-gray-500 mt-2">
-          You can request a new code in 59 seconds
-        </p> */}
       </div>
-
-      {/* Footer */}
-      {/* <div className="text-center mt-8">
-        <Link href="/account-creation" className="text-gray-500 hover:text-gray-700 font-medium">
-          ← Back to account creation
-        </Link>
-      </div> */}
     </>
   );
 }
