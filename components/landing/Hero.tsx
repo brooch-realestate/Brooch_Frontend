@@ -15,7 +15,7 @@ export default function Hero() {
 
   return (
     <section className="relative min-h-[600px] md:min-h-[700px] lg:min-h-[800px] xl:min-h-[900px] 2xl:min-h-[1000px] flex items-center">
-      {/* Background Image with Overlay */}
+      {/* Background Image */}
       <div className="absolute inset-0 z-0">
         <Image 
           src="/hero-landing-image-.jpg" 
@@ -25,14 +25,14 @@ export default function Hero() {
           priority
           quality={100}
         />
-        {/* Gradient Overlay */}
+  
       </div>
 
       {/* Content */}
       <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 md:py-20 lg:py-24">
-        <div className="max-w-3xl">
+        <div className="max-w-7xl">
           {/* Hero Text */}
-          <h1 className="text-white text-4xl sm:text-5xl md:text-6xl lg:text-7xl xl:text-8xl font-bold mb-4 md:mb-6 leading-tight">
+          <h1 className="text-white text-4xl sm:text-2xl md:text-3xl lg:text-4xl xl:text-5xl font-bold mb-4 md:mb-6 leading-tight">
             Find and List Verified Property with Ease
           </h1>
           <p className="text-white/90 text-base sm:text-lg md:text-xl lg:text-2xl mb-8 md:mb-12 max-w-2xl">
