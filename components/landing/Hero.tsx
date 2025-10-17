@@ -23,17 +23,18 @@ export default function Hero() {
           fill
           className="object-cover"
           priority
-          quality={100}
+          quality={75}
         />
   
       </div>
 
       {/* Content */}
       <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 md:py-20 lg:py-24">
-        <div className="max-w-7xl">
+        <div>
           {/* Hero Text */}
           <h1 className="text-white text-4xl sm:text-2xl md:text-3xl lg:text-4xl xl:text-5xl font-bold mb-4 md:mb-6 leading-tight">
-            Find and List Verified Property with Ease
+            Find and List Verified<br />
+            Property with Ease
           </h1>
           <p className="text-white/90 text-base sm:text-lg md:text-xl lg:text-2xl mb-8 md:mb-12 max-w-2xl">
             Real estate made simple. Discover verified properties, compare options with ease, and connect directly with owners, agents, and developers — all on one secure platform.
