@@ -29,24 +29,26 @@ export default function Hero() {
       </div>
 
       {/* Content */}
-      <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 md:py-20 lg:py-24">
+      <div className="relative z-10 w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 md:py-20 lg:py-24">
         <div>
-          {/* Hero Text */}
-          <h1 className="text-white text-4xl sm:text-2xl md:text-3xl lg:text-4xl xl:text-5xl font-bold mb-4 md:mb-6 leading-tight">
-            Find and List Verified<br />
-            Property with Ease
-          </h1>
-          <p className="text-white/90 text-base sm:text-lg md:text-xl lg:text-2xl mb-8 md:mb-12 max-w-2xl">
-            Real estate made simple. Discover verified properties, compare options with ease, and connect directly with owners, agents, and developers — all on one secure platform.
-          </p>
+          {/* Hero Text Container */}
+          <div className="max-w-[800px] lg:max-w-[960px] xl:max-w-[1080px] mx-auto lg:mx-0">
+            <h1 className="text-white text-4xl sm:text-3xl md:text-4xl lg:text-5xl xl:text-7xl font-bold mb-4 md:mb-6 leading-tight">
+              Find and List Verified<br />
+              Property with Ease
+            </h1>
+            <p className="text-white/90 text-base sm:text-lg md:text-xl lg:text-2xl mb-8 md:mb-12 max-w-2xl">
+              Real estate made simple. Discover verified properties, compare options with ease, and connect directly with owners, agents, and developers — all on one secure platform.
+            </p>
+          </div>
 
           {/* Search Card */}
-          <div className="bg-white rounded-2xl shadow-2xl p-4 sm:p-6 md:p-8">
+          <div className="bg-white rounded-2xl shadow-2xl p-4 sm:p-6 md:p-12">
             {/* Rent/Buy Tabs */}
-            <div className="flex gap-2 mb-6">
+            <div className="flex gap-2 mb-6 ">
               <button
                 onClick={() => setActiveTab('rent')}
-                className={`flex-1 py-3 px-6 rounded-lg font-semibold transition-all ${
+                className={`flex-1 py-3 px-6 border-b-4 font-semibold transition-all ${
                   activeTab === 'rent'
                     ? 'bg-primary-500 text-white'
                     : 'bg-gray-100 text-gray-700 hover:bg-gray-200'
