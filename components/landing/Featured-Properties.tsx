@@ -231,7 +231,7 @@ export default function FeaturedProperties() {
         <div className="border-t border-gray-200 pt-8 mt-6 md:mt-9 lg:mt-14 ">
           <div className="flex items-center justify-between">
             <div className="text-gray-600">
-              <span className="text-2xl font-bold text-gray-900">
+              <span className="text-xl font-bold text-gray-900">
                 {String(currentPage + 1).padStart(2, '0')}
               </span>
               <span className="text-lg"> of {String(totalPages).padStart(2, '0')}</span>
