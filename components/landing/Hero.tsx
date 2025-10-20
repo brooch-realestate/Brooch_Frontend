@@ -3,6 +3,45 @@
 import Image from 'next/image';
 import { useState } from 'react';
 
+// Common styles for reuse
+const selectStyles = "w-full pl-10 pr-10 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary-500 focus:border-primary-500 outline-none bg-[#F7F7F7] appearance-none cursor-pointer text-gray-700";
+const iconWrapperStyles = "absolute left-3 top-1/2 -translate-y-1/2 text-primary-500";
+const labelStyles = "block text-sm font-medium text-gray-700 mb-2";
+
+interface SelectFieldProps {
+  label: string;
+  value: string;
+  onChange: (value: string) => void;
+  options: Array<{ value: string; label: string }>;
+  icon: string;
+}
+
+const SelectField = ({ label, value, onChange, options, icon }: SelectFieldProps) => (
+  <div className="relative">
+    <label className={labelStyles}>{label}</label>
+    <div className="relative">
+      <div className={iconWrapperStyles}>
+        <Image src={icon} alt="" width={20} height={20} className="w-5 h-5" />
+      </div>
+      <select
+        value={value}
+        onChange={(e) => onChange(e.target.value)}
+        className={selectStyles}
+      >
+        <option value="" className="text-gray-500">
+          {/* Select */}
+        </option>
+        {options.map(option => (
+          <option key={option.value} value={option.value}>{option.label}</option>
+        ))}
+      </select>
+      <div className="absolute right-3 top-1/2 -translate-y-1/2 pointer-events-none">
+        <Image src="/dropdown.svg" alt="" width={20} height={20} className="w-5 h-5" />
+      </div>
+    </div>
+  </div>
+);
+
 export default function Hero() {
   const [activeTab, setActiveTab] = useState<'rent' | 'buy'>('rent');
   const [location, setLocation] = useState('');
@@ -69,121 +108,46 @@ export default function Hero() {
             </div>
 
             {/* Search Filters */}
-            <div className="grid grid-cols-1 md:grid-cols-4 gap-4  md:gap-10 lg:gap-20 items-end">
-              {/* Location */}
-              <div className="relative">
-                <label className="block text-sm font-medium text-gray-700 mb-2">
-                  Location
-                </label>
-                <div className="relative">
-                  <div className="absolute left-3 top-1/2 -translate-y-1/2 text-primary-500">
-                    <Image 
-                      src="/location-04.svg" 
-                      alt="" 
-                      width={20} 
-                      height={20}
-                      className="w-5 h-5"
-                    />
-                  </div>
-                  <select
-                    value={location}
-                    onChange={(e) => setLocation(e.target.value)}
-                    className="w-full pl-10 pr-10 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary-500 focus:border-primary-500 outline-none bg-[#F7F7F7] appearance-none cursor-pointer text-gray-700"
-                  >
-                    <option value="">Select location</option>
-                    <option value="lagos">Lagos</option>
-                    <option value="abuja">Abuja</option>
-                    <option value="portharcourt">Port Harcourt</option>
-                    <option value="ibadan">Ibadan</option>
-                  </select>
-                  <div className="absolute right-3 top-1/2 -translate-y-1/2 pointer-events-none">
-                    <Image 
-                      src="/dropdown.svg" 
-                      alt="" 
-                      width={20} 
-                      height={20}
-                      className="w-5 h-5"
-                    />
-                  </div>
-                </div>
-              </div>
+            <div className="grid grid-cols-1 md:grid-cols-4 gap-4 md:gap-10 lg:gap-20 items-end">
+              <SelectField
+                label="Location"
+                value={location}
+                onChange={setLocation}
+                icon="/location-04.svg"
+                options={[
+                  { value: 'lagos', label: 'Lagos' },
+                  { value: 'abuja', label: 'Abuja' },
+                  { value: 'portharcourt', label: 'Port Harcourt' },
+                  { value: 'ibadan', label: 'Ibadan' }
+                ]}
+              />
 
-              {/* Property Type */}
-              <div className="relative">
-                <label className="block text-sm font-medium text-gray-700 mb-2">
-                  Property Type
-                </label>
-                <div className="relative">
-                  <div className="absolute left-3 top-1/2 -translate-y-1/2 text-primary-500">
-                    <Image 
-                      src="/setting-05.svg" 
-                      alt="" 
-                      width={20} 
-                      height={20}
-                      className="w-5 h-5"
-                    />
-                  </div>
-                  <select
-                    value={propertyType}
-                    onChange={(e) => setPropertyType(e.target.value)}
-                    className="w-full pl-10 pr-10 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary-500 focus:border-primary-500 outline-none bg-[#F7F7F7] appearance-none cursor-pointer text-gray-700"
-                  >
-                    <option value="">Select type</option>
-                    <option value="apartment">Apartment</option>
-                    <option value="house">House</option>
-                    <option value="villa">Villa</option>
-                    <option value="land">Land</option>
-                  </select>
-                  <div className="absolute right-3 top-1/2 -translate-y-1/2 pointer-events-none">
-                    <Image 
-                      src="/dropdown.svg" 
-                      alt="" 
-                      width={20} 
-                      height={20}
-                      className="w-5 h-5"
-                    />
-                  </div>
-                </div>
-              </div>
+              <SelectField
+                label="Property Type"
+                value={propertyType}
+                onChange={setPropertyType}
+                icon="/setting-05.svg"
+                options={[
+                  { value: 'apartment', label: 'Apartment' },
+                  { value: 'house', label: 'House' },
+                  { value: 'villa', label: 'Villa' },
+                  { value: 'land', label: 'Land' }
+                ]}
+              />
 
-              {/* Number of Rooms */}
-              <div className="relative">
-                <label className="block text-sm font-medium text-gray-700 mb-2">
-                  Number of Rooms
-                </label>
-                <div className="relative">
-                  <div className="absolute left-3 top-1/2 -translate-y-1/2 text-primary-500">
-                    <Image 
-                      src="/bed-double.svg" 
-                      alt="" 
-                      width={20} 
-                      height={20}
-                      className="w-5 h-5"
-                    />
-                  </div>
-                  <select
-                    value={numberOfRooms}
-                    onChange={(e) => setNumberOfRooms(e.target.value)}
-                    className="w-full pl-10 pr-10 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary-500 focus:border-primary-500 outline-none bg-[#F7F7F7] appearance-none cursor-pointer text-gray-700"
-                  >
-                    <option value="">Select rooms</option>
-                    <option value="1">1 Room</option>
-                    <option value="2">2 Rooms</option>
-                    <option value="3">3 Rooms</option>
-                    <option value="4">4 Rooms</option>
-                    <option value="5+">5+ Rooms</option>
-                  </select>
-                  <div className="absolute right-3 top-1/2 -translate-y-1/2 pointer-events-none">
-                    <Image 
-                      src="/dropdown.svg" 
-                      alt="" 
-                      width={20} 
-                      height={20}
-                      className="w-5 h-5"
-                    />
-                  </div>
-                </div>
-              </div>
+              <SelectField
+                label="Number of Rooms"
+                value={numberOfRooms}
+                onChange={setNumberOfRooms}
+                icon="/bed-double.svg"
+                options={[
+                  { value: '1', label: '1 Room' },
+                  { value: '2', label: '2 Rooms' },
+                  { value: '3', label: '3 Rooms' },
+                  { value: '4', label: '4 Rooms' },
+                  { value: '5+', label: '5+ Rooms' }
+                ]}
+              />
               {/* Search Button (narrower) */}
               <div className="flex">
                 <button
