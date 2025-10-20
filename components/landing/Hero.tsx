@@ -29,7 +29,7 @@ export default function Hero() {
       </div>
 
       {/* Content */}
-      <div className="relative z-10 w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 md:py-20 lg:py-24">
+      <div className="relative z-10 w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 md:py-20 lg:py-24 ">
         <div>
           {/* Hero Text Container */}
           <div className="max-w-[800px] lg:max-w-[960px] xl:max-w-[1080px] mx-auto lg:mx-0">
@@ -43,25 +43,25 @@ export default function Hero() {
           </div>
 
           {/* Search Card */}
-          <div className="bg-white rounded-2xl shadow-2xl p-4 sm:p-6 md:p-12">
+          <div className="bg-[#FFFFFF] rounded-2xl shadow-2xl p-4 sm:p-6 md:p-12 space-y-6 md:space-y-8 lg:space-y-10">
             {/* Rent/Buy Tabs */}
-            <div className="flex gap-2 mb-6 ">
+            <div className="flex gap-4 mb-6 md:mb-8 lg:mb-10 border-b border-gray-200">
               <button
                 onClick={() => setActiveTab('rent')}
-                className={`flex-1 py-3 px-6 border-b-4 font-semibold transition-all ${
+                className={`py-3 px-8 font-semibold transition-all text-gray-700 ${
                   activeTab === 'rent'
-                    ? 'bg-primary-500 text-white'
-                    : 'bg-gray-100 text-gray-700 hover:bg-gray-200'
+                    ? 'border-b-4 border-primary-500 text-primary-500'
+                    : 'hover:text-primary-500'
                 }`}
               >
                 Rent
               </button>
               <button
                 onClick={() => setActiveTab('buy')}
-                className={`flex-1 py-3 px-6 rounded-lg font-semibold transition-all ${
+                className={`py-3 px-8 font-semibold transition-all text-gray-700 ${
                   activeTab === 'buy'
-                    ? 'bg-primary-500 text-white'
-                    : 'bg-gray-100 text-gray-700 hover:bg-gray-200'
+                    ? 'border-b-4 border-primary-500 text-primary-500'
+                    : 'hover:text-primary-500'
                 }`}
               >
                 Buy
@@ -69,7 +69,7 @@ export default function Hero() {
             </div>
 
             {/* Search Filters */}
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-4 mb-6">
+            <div className="grid grid-cols-1 md:grid-cols-4 gap-4  md:gap-10 lg:gap-20 items-end">
               {/* Location */}
               <div className="relative">
                 <label className="block text-sm font-medium text-gray-700 mb-2">
@@ -88,7 +88,7 @@ export default function Hero() {
                   <select
                     value={location}
                     onChange={(e) => setLocation(e.target.value)}
-                    className="w-full pl-10 pr-10 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary-500 focus:border-primary-500 outline-none bg-white appearance-none cursor-pointer text-gray-700"
+                    className="w-full pl-10 pr-10 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary-500 focus:border-primary-500 outline-none bg-[#F7F7F7] appearance-none cursor-pointer text-gray-700"
                   >
                     <option value="">Select location</option>
                     <option value="lagos">Lagos</option>
@@ -116,7 +116,7 @@ export default function Hero() {
                 <div className="relative">
                   <div className="absolute left-3 top-1/2 -translate-y-1/2 text-primary-500">
                     <Image 
-                      src="/search-list-02.svg" 
+                      src="/setting-05.svg" 
                       alt="" 
                       width={20} 
                       height={20}
@@ -126,7 +126,7 @@ export default function Hero() {
                   <select
                     value={propertyType}
                     onChange={(e) => setPropertyType(e.target.value)}
-                    className="w-full pl-10 pr-10 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary-500 focus:border-primary-500 outline-none bg-white appearance-none cursor-pointer text-gray-700"
+                    className="w-full pl-10 pr-10 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary-500 focus:border-primary-500 outline-none bg-[#F7F7F7] appearance-none cursor-pointer text-gray-700"
                   >
                     <option value="">Select type</option>
                     <option value="apartment">Apartment</option>
@@ -164,7 +164,7 @@ export default function Hero() {
                   <select
                     value={numberOfRooms}
                     onChange={(e) => setNumberOfRooms(e.target.value)}
-                    className="w-full pl-10 pr-10 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary-500 focus:border-primary-500 outline-none bg-white appearance-none cursor-pointer text-gray-700"
+                    className="w-full pl-10 pr-10 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary-500 focus:border-primary-500 outline-none bg-[#F7F7F7] appearance-none cursor-pointer text-gray-700"
                   >
                     <option value="">Select rooms</option>
                     <option value="1">1 Room</option>
@@ -184,22 +184,23 @@ export default function Hero() {
                   </div>
                 </div>
               </div>
+              {/* Search Button (narrower) */}
+              <div className="flex">
+                <button
+                  onClick={handleSearch}
+                  className="bg-primary-500 text-white py-3 px-6 rounded-lg font-semibold hover:bg-primary-700 transition-colors flex items-center justify-center gap-2 h-[46px] md:min-w-[150px]"
+                >
+                  <span>Search</span>
+                  <Image 
+                    src="/right-arrow.svg" 
+                    alt="" 
+                    width={20} 
+                    height={20}
+                    className="w-5 h-5"
+                  />
+                </button>
+              </div>
             </div>
-
-            {/* Search Button */}
-            <button
-              onClick={handleSearch}
-              className="w-full bg-primary-500 text-white py-4 px-6 rounded-lg font-semibold hover:bg-primary-700 transition-colors flex items-center justify-center gap-2"
-            >
-              <span>Search</span>
-              <Image 
-                src="/right-arrow.svg" 
-                alt="" 
-                width={20} 
-                height={20}
-                className="w-5 h-5"
-              />
-            </button>
           </div>
         </div>
       </div>
