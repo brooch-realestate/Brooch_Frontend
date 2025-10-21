@@ -160,7 +160,7 @@ export default function AboutPartners() {
                             {/* Button */}
                             <Button 
                                 variant="outline" 
-                                className="font-semibold bg-white self-end py-6"
+                                className="font-semibold !bg-white self-end py-6"
                             >
                                 {userType.buttonText}
                                 <Image 
@@ -222,7 +222,7 @@ export default function AboutPartners() {
                                             {/* Button */}
                                             <Button 
                                                 variant="outline" 
-                                                className="font-semibold bg-white self-start"
+                                                className="font-semibold !bg-white self-end py-6"
                                             >
                                                 See Projects
                                                 <Image 
