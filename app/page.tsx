@@ -2,6 +2,7 @@ import Navbar from '@/components/landing/Navbar';
 import Hero from '@/components/landing/Hero';
 import FeaturedProperties from '@/components/landing/Featured-Properties';
 import WhyChooseBrooch from '@/components/landing/Why-choose-brooch';
+import AboutPartners from '@/components/landing/About-Partners';
 
 
 export default function Home() {
@@ -11,6 +12,7 @@ export default function Home() {
       <Hero />
       <FeaturedProperties />
       <WhyChooseBrooch />
+      <AboutPartners />
     </div>
   );
 }
