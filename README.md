@@ -1,6 +1,6 @@
 # Brooch Frontend
 
-This is the frontend application for Brooch, built with Next.js 15 and featuring a custom color system with Tailwind CSS v4.
+This is the frontend application for Brooch, a real estate platform built with Next.js 15 and featuring a custom color system with Tailwind CSS v4.
 
 ## Brooch Color System
 
@@ -9,19 +9,25 @@ This project implements a comprehensive color system with four main color famili
 - **Royal Purple (Primary)** - `#74006F` - Main brand color for primary actions and branding
 - **Teal (Secondary)** - `#1b7979` - Supporting color for balance and calm elements  
 - **Sun Gold (Tertiary)** - `#f2c75b` - Warm accent color for highlights and call-to-actions
-- **Blush Pink (Accent)** - `#fcdf31` - Special accent for decorative elements
+- **Blush Pink (Accent)** - `#fcdf3` - Special accent for decorative elements
 
 Each color family includes 5 shades (100, 300, 500, 700, 900) for versatile design applications.
 
-### Quick Start
+## Getting Started
+
+First, run the development server:
 
 ```bash
 npm run dev
+# or
+yarn dev
+# or  
+pnpm dev
 ```
 
 Open [http://localhost:3000](http://localhost:3000) to view the application.
 
-### Color System Usage
+## Color System Usage
 
 **Tailwind Classes:**
 ```tsx
@@ -38,56 +44,32 @@ background: var(--secondary-100);    // Light teal
 border-color: var(--tertiary-700);   // Medium sun gold
 ```
 
-### Project Structure
+## Project Structure
 
 ```
 app/
-  ├── page.tsx              # Homepage showcasing the color system
-  ├── colors/               # Complete color palette reference
-  ├── components/           # UI components demo page
-  └── globals.css           # Color system definitions
+  ├── (auth-flow)/          # Authentication flow pages
+  ├── login/                # Login page
+  ├── forgot-password/      # Password reset page
+  ├── verify-otp/           # OTP verification page
+  ├── page.tsx              # Homepage
+  ├── layout.tsx            # Root layout
+  └── globals.css           # Global styles and color system
 
 components/
-  └── ui/
-      └── BroochComponents.tsx  # Reusable themed components
+  ├── auth/                 # Authentication components
+  └── ui/                   # Reusable UI components
 
-types/
-  └── colors.ts             # TypeScript definitions for colors
-
-COLORS.md                   # Detailed color system documentation
+public/                     # Static assets (images, icons, SVGs)
 ```
 
-### Available Routes
+## Technology Stack
 
-- `/` - Homepage with color system overview
-- `/colors` - Interactive color palette reference  
-- `/components` - Pre-built component examples
-
-### Development
-
-This project uses:
 - **Next.js 15** with App Router and Turbopack
 - **Tailwind CSS v4** with custom color system
 - **TypeScript** for type safety
 - **React 19** for UI components
-
-## Getting Started
-
-First, run the development server:
-
-```bash
-npm run dev
-# or
-yarn dev
-# or  
-pnpm dev
-```
-
-The application will be available at [http://localhost:3000](http://localhost:3000).
-
-## Color Documentation
-
-See `COLORS.md` for comprehensive documentation of the Brooch color system, including usage guidelines, accessibility notes, and design patterns.
+- **Namian Font** (Google Fonts) for typography
 
 ## Learn More
 
