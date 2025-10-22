@@ -1,0 +1,17 @@
+[
+    {
+        "id": 1,
+        "question": "What is Brooch?",
+        "answer": "Brooch is a property marketplace that connects buyers, renters, owners, developers, and realtors on one trusted platform with verified listings."
+    },
+    {
+        "id": 2,
+        "question": "Is Brooch available outside Nigeria?",
+        "answer": "Right now, Brooch is focused on the Nigerian market. More regions may be added later."
+    },
+    {
+        "id": 3,
+        "question": "Do I need an account to search for properties?",
+        "answer": "You can browse listings without an account, but creating one lets you save searches, bookmark properties, and chat directly with owners and agents."
+    }
+]

@@ -1,0 +1,30 @@
+[
+    {
+        "id": 1,
+        "name": "Ada",
+        "role": "First-time Renter",
+        "image": "/Ade.png",
+        "testimonial": "Finding my first apartment used to feel overwhelming. I was worried about fake listings and getting scammed. With Brooch, every property I saw was verified, and the filters made it easy to find exactly what I wanted. Within a few weeks, I moved into my new place with zero stress."
+    },
+    {
+        "id": 2,
+        "name": "Chidi",
+        "role": "Property Developer",
+        "image": "/Ade.png",
+        "testimonial": "As a developer, reaching the right buyers was always a challenge. Brooch changed that completely. The platform's verified system builds trust, and I can showcase all my projects in one place. My sales cycle has never been faster."
+    },
+    {
+        "id": 3,
+        "name": "Fatima",
+        "role": "Real Estate Agent",
+        "image": "/Ade.png",
+        "testimonial": "Managing multiple listings used to be chaotic. Brooch streamlined everything for me. I can now manage my portfolio, connect with serious buyers, and close deals faster. It's the tool every agent needs."
+    },
+    {
+        "id": 4,
+        "name": "Tunde",
+        "role": "Home Buyer",
+        "image": "/Ade.png",
+        "testimonial": "Buying my first home felt like navigating a maze. Brooch made it simple. The verified listings gave me confidence, and the chat feature let me connect directly with owners. I found my dream home in less than a month."
+    }
+]
