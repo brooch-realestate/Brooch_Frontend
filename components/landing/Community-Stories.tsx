@@ -33,8 +33,8 @@ export default function CommunityStories() {
     return (
         <section className="bg-primary relative overflow-hidden py-16 md:py-20 lg:py-24">
             {/* Decorative Brooch Text */}
-            <div className="absolute bottom-8 left-1/2 -translate-x-1/2 opacity-20">
-                <h2 className="text-[120px] md:text-[180px] lg:text-[240px] font-bold text-primary-300 whitespace-nowrap">
+            <div className="absolute bottom-4 md:-bottom-12 lg:-bottom-16 left-0 right-0 w-full flex justify-center opacity-20 pointer-events-none">
+                <h2 className="text-[180px] sm:text-[240px] md:text-[320px] lg:text-[400px] xl:text-[480px] font-bold text-primary-300 whitespace-nowrap tracking-wider">
                     Brooch
                 </h2>
             </div>
