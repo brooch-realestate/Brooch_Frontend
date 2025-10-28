@@ -1,6 +1,7 @@
 import Navbar from '@/components/landing/Navbar';
 import BuyPageHeading from '@/components/unregistered-user/BuyPageHeading';
 import BuyPropertyListing from '@/components/unregistered-user/BuyPropertyListing';
+import Footer from '@/components/landing/Footer';
 
 export default function UnregisteredUserBuyPage() {
   return (
@@ -8,6 +9,7 @@ export default function UnregisteredUserBuyPage() {
       <Navbar />
       <BuyPageHeading />
       <BuyPropertyListing />
+      <Footer />
     </div>
   );
 }
