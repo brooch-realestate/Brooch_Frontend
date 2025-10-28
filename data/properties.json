@@ -115,5 +115,83 @@
     "price": 450000,
     "priceType": "monthly",
     "currency": "NGN"
+  },
+  {
+    "id": "10",
+    "title": "DUPLEX IN LEKKI",
+    "description": "A stunning 4-bedroom, 3-bathroom villa in a peaceful suburban neighborhood",
+    "image": "/Feat-prop01.png",
+    "propertyType": "Villa",
+    "listingType": "For Sale",
+    "bedrooms": 4,
+    "bathrooms": 3,
+    "price": 60000000,
+    "priceType": "sale",
+    "currency": "NGN"
+  },
+  {
+    "id": "11",
+    "title": "DUPLEX IN LEKKI",
+    "description": "A stunning 4-bedroom, 3-bathroom villa in a peaceful suburban neighborhood",
+    "image": "/Feat-prop02.png",
+    "propertyType": "Villa",
+    "listingType": "For Rent",
+    "bedrooms": 5,
+    "bathrooms": 4,
+    "price": 800000,
+    "priceType": "monthly",
+    "currency": "NGN"
+  },
+  {
+    "id": "12",
+    "title": "DUPLEX IN LEKKI",
+    "description": "A stunning 4-bedroom, 3-bathroom villa in a peaceful suburban neighborhood",
+    "image": "/Feat-prop03.png",
+    "propertyType": "Villa",
+    "listingType": "For Sale",
+    "bedrooms": 3,
+    "bathrooms": 2,
+    "price": 520000,
+    "priceType": "sale",
+    "currency": "USD"
+  },
+  {
+    "id": "13",
+    "title": "DUPLEX IN LEKKI",
+    "description": "A stunning 4-bedroom, 3-bathroom villa in a peaceful suburban neighborhood",
+    "image": "/Feat-prop01.png",
+    "propertyType": "Villa",
+    "listingType": "For Rent",
+    "bedrooms": 4,
+    "bathrooms": 3,
+    "price": 550000,
+    "priceType": "monthly",
+    "currency": "NGN"
+  },
+  {
+    "id": "14",
+    "title": "DUPLEX IN LEKKI",
+    "description": "A stunning 4-bedroom, 3-bathroom villa in a peaceful suburban neighborhood",
+    "image": "/Feat-prop02.png",
+    "propertyType": "Villa",
+    "listingType": "For Sale",
+    "bedrooms": 5,
+    "bathrooms": 4,
+    "price": 85000000,
+    "priceType": "sale",
+    "currency": "NGN"
+  },
+  {
+    "id": "15",
+    "title": "DUPLEX IN LEKKI",
+    "description": "A stunning 4-bedroom, 3-bathroom villa in a peaceful suburban neighborhood",
+    "image": "/Feat-prop03.png",
+    "propertyType": "Villa",
+    "listingType": "For Rent",
+    "bedrooms": 3,
+    "bathrooms": 2,
+    "price": 420000,
+    "priceType": "monthly",
+    "currency": "NGN"
   }
 ]
