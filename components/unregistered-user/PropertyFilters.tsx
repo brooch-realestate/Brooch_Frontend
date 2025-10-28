@@ -53,16 +53,16 @@ export default function PropertyFilters({ onSearch }: PropertyFiltersProps) {
 
   return (
     <div className="bg-white rounded-2xl shadow-md p-4 md:p-6">
-      <div className="flex flex-wrap items-center gap-3 md:gap-4">
+      <div className="flex flex-wrap items-center gap-2 md:gap-3">
         {/* Location Input */}
-        <div className="flex items-center gap-3 flex-1 min-w-[200px]">
-          <div className="w-10 h-10 rounded-full bg-primary-100 flex items-center justify-center flex-shrink-0">
+        <div className="flex items-center gap-2 px-3 py-2 border border-gray-300 rounded-lg hover:border-primary-500 transition-colors flex-1 min-w-[160px]">
+          <div className="w-5 h-5 flex items-center justify-center flex-shrink-0">
             <Image
               src="/location-04.svg"
               alt="Location"
-              width={20}
-              height={20}
-              className="w-5 h-5"
+              width={14}
+              height={14}
+              className="w-3.5 h-3.5"
             />
           </div>
           <input
@@ -70,7 +70,7 @@ export default function PropertyFilters({ onSearch }: PropertyFiltersProps) {
             placeholder="Location"
             value={filters.location}
             onChange={(e) => handleFilterChange('location', e.target.value)}
-            className="flex-1 outline-none text-gray-700 placeholder:text-gray-500"
+            className="flex-1 outline-none text-sm text-gray-700 placeholder:text-gray-500"
           />
         </div>
 
@@ -78,26 +78,26 @@ export default function PropertyFilters({ onSearch }: PropertyFiltersProps) {
         <div className="relative">
           <button
             onClick={() => handleDropdownToggle('propertyType')}
-            className="flex items-center gap-3 px-4 py-2 border border-gray-300 rounded-lg hover:border-primary-500 transition-colors min-w-[160px]"
+            className="flex items-center gap-2 px-3 py-2 border border-gray-300 rounded-lg hover:border-primary-500 transition-colors min-w-[140px]"
           >
-            <div className="w-6 h-6 rounded-full bg-primary-100 flex items-center justify-center flex-shrink-0">
+            <div className="w-5 h-5 flex items-center justify-center flex-shrink-0">
               <Image
                 src="/villa-icon.svg"
                 alt="Property Type"
-                width={16}
-                height={16}
-                className="w-4 h-4"
+                width={14}
+                height={14}
+                className="w-3.5 h-3.5"
               />
             </div>
-            <span className="flex-1 text-left text-gray-700">
+            <span className="flex-1 text-left text-sm text-gray-700">
               {filters.propertyType || 'Property Type'}
             </span>
             <Image
               src="/dropdown.svg"
               alt=""
-              width={16}
-              height={16}
-              className={`w-4 h-4 transition-transform ${
+              width={14}
+              height={14}
+              className={`w-3.5 h-3.5 transition-transform ${
                 openDropdown === 'propertyType' ? 'rotate-180' : ''
               }`}
             />
@@ -121,26 +121,26 @@ export default function PropertyFilters({ onSearch }: PropertyFiltersProps) {
         <div className="relative">
           <button
             onClick={() => handleDropdownToggle('bedrooms')}
-            className="flex items-center gap-3 px-4 py-2 border border-gray-300 rounded-lg hover:border-primary-500 transition-colors min-w-[150px]"
+            className="flex items-center gap-2 px-3 py-2 border border-gray-300 rounded-lg hover:border-primary-500 transition-colors min-w-[120px]"
           >
-            <div className="w-6 h-6 rounded-full bg-primary-100 flex items-center justify-center flex-shrink-0">
+            <div className="w-5 h-5 flex items-center justify-center flex-shrink-0">
               <Image
                 src="/bed-double.svg"
                 alt="Bedrooms"
-                width={16}
-                height={16}
-                className="w-4 h-4"
+                width={14}
+                height={14}
+                className="w-3.5 h-3.5"
               />
             </div>
-            <span className="flex-1 text-left text-gray-700">
+            <span className="flex-1 text-left text-sm text-gray-700">
               {filters.bedrooms || 'Bedrooms'}
             </span>
             <Image
               src="/dropdown.svg"
               alt=""
-              width={16}
-              height={16}
-              className={`w-4 h-4 transition-transform ${
+              width={14}
+              height={14}
+              className={`w-3.5 h-3.5 transition-transform ${
                 openDropdown === 'bedrooms' ? 'rotate-180' : ''
               }`}
             />
@@ -164,26 +164,26 @@ export default function PropertyFilters({ onSearch }: PropertyFiltersProps) {
         <div className="relative">
           <button
             onClick={() => handleDropdownToggle('minPrice')}
-            className="flex items-center gap-3 px-4 py-2 border border-gray-300 rounded-lg hover:border-primary-500 transition-colors min-w-[150px]"
+            className="flex items-center gap-2 px-3 py-2 border border-gray-300 rounded-lg hover:border-primary-500 transition-colors min-w-[115px]"
           >
-            <div className="w-6 h-6 rounded-full bg-primary-100 flex items-center justify-center flex-shrink-0">
+            <div className="w-5 h-5 flex items-center justify-center flex-shrink-0">
               <Image
                 src="/Currency.svg"
                 alt="Min Price"
-                width={16}
-                height={16}
-                className="w-4 h-4"
+                width={14}
+                height={14}
+                className="w-3.5 h-3.5"
               />
             </div>
-            <span className="flex-1 text-left text-gray-700">
+            <span className="flex-1 text-left text-sm text-gray-700">
               {filters.minPrice || 'Min Price'}
             </span>
             <Image
               src="/dropdown.svg"
               alt=""
-              width={16}
-              height={16}
-              className={`w-4 h-4 transition-transform ${
+              width={14}
+              height={14}
+              className={`w-3.5 h-3.5 transition-transform ${
                 openDropdown === 'minPrice' ? 'rotate-180' : ''
               }`}
             />
@@ -207,26 +207,26 @@ export default function PropertyFilters({ onSearch }: PropertyFiltersProps) {
         <div className="relative">
           <button
             onClick={() => handleDropdownToggle('maxPrice')}
-            className="flex items-center gap-3 px-4 py-2 border border-gray-300 rounded-lg hover:border-primary-500 transition-colors min-w-[150px]"
+            className="flex items-center gap-2 px-3 py-2 border border-gray-300 rounded-lg hover:border-primary-500 transition-colors min-w-[120px]"
           >
-            <div className="w-6 h-6 rounded-full bg-primary-100 flex items-center justify-center flex-shrink-0">
+            <div className="w-5 h-5 flex items-center justify-center flex-shrink-0">
               <Image
                 src="/Currency.svg"
                 alt="Max Price"
-                width={16}
-                height={16}
-                className="w-4 h-4"
+                width={14}
+                height={14}
+                className="w-3.5 h-3.5"
               />
             </div>
-            <span className="flex-1 text-left text-gray-700">
+            <span className="flex-1 text-left text-sm text-gray-700">
               {filters.maxPrice || 'Max Price'}
             </span>
             <Image
               src="/dropdown.svg"
               alt=""
-              width={16}
-              height={16}
-              className={`w-4 h-4 transition-transform ${
+              width={14}
+              height={14}
+              className={`w-3.5 h-3.5 transition-transform ${
                 openDropdown === 'maxPrice' ? 'rotate-180' : ''
               }`}
             />
@@ -249,14 +249,14 @@ export default function PropertyFilters({ onSearch }: PropertyFiltersProps) {
         {/* More Filters Button */}
         <Button
           variant="outline"
-          className="flex items-center gap-2 border-gray-300 hover:border-primary-500"
+          className="flex items-center gap-2 border-gray-300 hover:border-primary-500 px-3 py-2 h-auto text-sm"
         >
           <Image
             src="/Filters-Icon.svg"
             alt="Filters"
-            width={20}
-            height={20}
-            className="w-5 h-5"
+            width={16}
+            height={16}
+            className="w-4 h-4"
           />
           <span className="text-gray-700">More Filters</span>
         </Button>
@@ -264,15 +264,15 @@ export default function PropertyFilters({ onSearch }: PropertyFiltersProps) {
         {/* Search Button */}
         <Button
           onClick={handleSearch}
-          className="bg-primary-500 hover:bg-primary-600 text-white px-6 py-2 flex items-center gap-2"
+          className="bg-primary-500 hover:bg-primary-600 text-white px-4 py-2 h-auto flex items-center gap-2 text-sm"
         >
           Search
           <Image
             src="/right-arrow.svg"
             alt=""
-            width={20}
-            height={20}
-            className="w-5 h-5"
+            width={16}
+            height={16}
+            className="w-4 h-4"
           />
         </Button>
       </div>
