@@ -4,7 +4,31 @@ import * as React from "react"
 import useEmblaCarousel, {
   type UseEmblaCarouselType,
 } from "embla-carousel-react"
-// import { ArrowLeft, ArrowRight } from "lucide-react"
+
+// The project uses a single right-arrow SVG in `/public` and rotates it
+// for the previous button. Avoid external icon libraries to prevent
+// adding extra dependencies.
+function ArrowLeftIcon(props: { className?: string }) {
+  return (
+    <img
+      src="/right-arrow.svg"
+      alt=""
+      aria-hidden
+      className={props.className ?? "w-4 h-4 transform rotate-180"}
+    />
+  )
+}
+
+function ArrowRightIcon(props: { className?: string }) {
+  return (
+    <img
+      src="/right-arrow.svg"
+      alt=""
+      aria-hidden
+      className={props.className ?? "w-4 h-4"}
+    />
+  )
+}
 
 import { cn } from "@/lib/utils"
 import { Button } from "@/components/ui/button"
@@ -180,7 +204,7 @@ function CarouselPrevious({
   const { orientation, scrollPrev, canScrollPrev } = useCarousel()
 
   return (
-    <Button
+  <Button
       data-slot="carousel-previous"
       variant={variant}
       size={size}
@@ -194,8 +218,8 @@ function CarouselPrevious({
       disabled={!canScrollPrev}
       onClick={scrollPrev}
       {...props}
-    >
-      <ArrowLeft />
+      >
+      <ArrowLeftIcon />
       <span className="sr-only">Previous slide</span>
     </Button>
   )
@@ -210,7 +234,7 @@ function CarouselNext({
   const { orientation, scrollNext, canScrollNext } = useCarousel()
 
   return (
-    <Button
+  <Button
       data-slot="carousel-next"
       variant={variant}
       size={size}
@@ -224,8 +248,8 @@ function CarouselNext({
       disabled={!canScrollNext}
       onClick={scrollNext}
       {...props}
-    >
-      <ArrowRight />
+      >
+      <ArrowRightIcon />
       <span className="sr-only">Next slide</span>
     </Button>
   )
