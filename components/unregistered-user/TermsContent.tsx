@@ -204,28 +204,28 @@ export default function TermsContent() {
               <p className="text-gray-700 mb-4 leading-relaxed">As a user of Brooch, you agree to:</p>
               <ul className="space-y-4 text-gray-700">
                 <li className="flex gap-3">
-                  <span className="text-primary-600 mt-1.5 flex-shrink-0">•</span>
+                  <span className="text-primary-500 mt-1.5 flex-shrink-0">•</span>
                   <span className="leading-relaxed">
                     Provide accurate and truthful information when creating an account, listing a property, or
                     contacting other users.
                   </span>
                 </li>
                 <li className="flex gap-3">
-                  <span className="text-primary-600 mt-1.5 flex-shrink-0">•</span>
+                  <span className="text-primary-500 mt-1.5 flex-shrink-0">•</span>
                   <span className="leading-relaxed">
                     Keep your account credentials (username, email, password) private and secure, and notify
                     Brooch immediately if you suspect unauthorized use.
                   </span>
                 </li>
                 <li className="flex gap-3">
-                  <span className="text-primary-600 mt-1.5 flex-shrink-0">•</span>
+                  <span className="text-primary-500 mt-1.5 flex-shrink-0">•</span>
                   <span className="leading-relaxed">
                     Refrain from using Brooch for unlawful purposes, including fraud, scams, or
                     misrepresentation.
                   </span>
                 </li>
                 <li className="flex gap-3">
-                  <span className="text-primary-600 mt-1.5 flex-shrink-0">•</span>
+                  <span className="text-primary-500 mt-1.5 flex-shrink-0">•</span>
                   <span className="leading-relaxed">
                     Respect other users by maintaining polite and professional communication within the
                     platform.
@@ -242,28 +242,28 @@ export default function TermsContent() {
               <h3 className="text-2xl font-bold text-primary-500 mb-4">Property Listings</h3>
               <ul className="space-y-4 text-gray-700">
                 <li className="flex gap-3">
-                  <span className="text-primary-600 mt-1.5 flex-shrink-0">•</span>
+                  <span className="text-primary-500 mt-1.5 flex-shrink-0">•</span>
                   <span className="leading-relaxed">
                     All property listings submitted on Brooch must include accurate details, clear photographs,
                     and lawful ownership or agency rights.
                   </span>
                 </li>
                 <li className="flex gap-3">
-                  <span className="text-primary-600 mt-1.5 flex-shrink-0">•</span>
+                  <span className="text-primary-500 mt-1.5 flex-shrink-0">•</span>
                   <span className="leading-relaxed">
                     Listings are subject to verification and review by Brooch before becoming visible to the
                     public. Verification does not guarantee sale or rent but provides added trust for seekers.
                   </span>
                 </li>
                 <li className="flex gap-3">
-                  <span className="text-primary-600 mt-1.5 flex-shrink-0">•</span>
+                  <span className="text-primary-500 mt-1.5 flex-shrink-0">•</span>
                   <span className="leading-relaxed">
                     Brooch reserves the right to edit, reject, or remove any listing that is incomplete,
                     misleading, fraudulent, or in violation of our guidelines.
                   </span>
                 </li>
                 <li className="flex gap-3">
-                  <span className="text-primary-600 mt-1.5 flex-shrink-0">•</span>
+                  <span className="text-primary-500 mt-1.5 flex-shrink-0">•</span>
                   <span className="leading-relaxed">
                     You, the user, remain the owner of the content you upload, but by posting, you grant Brooch
                     the non-exclusive right to display, promote, and distribute your listing on the platform.
@@ -277,28 +277,28 @@ export default function TermsContent() {
               <h3 className="text-2xl font-bold text-primary-500 mb-4">Communication</h3>
               <ul className="space-y-4 text-gray-700">
                 <li className="flex gap-3">
-                  <span className="text-primary-600 mt-1.5 flex-shrink-0">•</span>
+                  <span className="text-primary-500 mt-1.5 flex-shrink-0">•</span>
                   <span className="leading-relaxed">
                     Brooch offers built-in messaging tools to allow direct and safe communication between
                     seekers, sellers, developers, and realtors.
                   </span>
                 </li>
                 <li className="flex gap-3">
-                  <span className="text-primary-600 mt-1.5 flex-shrink-0">•</span>
+                  <span className="text-primary-500 mt-1.5 flex-shrink-0">•</span>
                   <span className="leading-relaxed">
                     All communication must be respectful and related to property inquiries. Spamming,
                     harassment, offensive language, or unrelated promotions are strictly prohibited.
                   </span>
                 </li>
                 <li className="flex gap-3">
-                  <span className="text-primary-600 mt-1.5 flex-shrink-0">•</span>
+                  <span className="text-primary-500 mt-1.5 flex-shrink-0">•</span>
                   <span className="leading-relaxed">
                     Brooch reserves the right to edit, reject, or remove any listing that is incomplete,
                     misleading, fraudulent, or in violation of our guidelines.
                   </span>
                 </li>
                 <li className="flex gap-3">
-                  <span className="text-primary-600 mt-1.5 flex-shrink-0">•</span>
+                  <span className="text-primary-500 mt-1.5 flex-shrink-0">•</span>
                   <span className="leading-relaxed">
                     Users are encouraged to keep discussions within the platform for transparency and safety.
                     Brooch is not responsible for interactions or agreements made outside of the app.
@@ -312,27 +312,27 @@ export default function TermsContent() {
               <h3 className="text-2xl font-bold text-primary-500 mb-4">Payments (if applicable)</h3>
               <ul className="space-y-4 text-gray-700">
                 <li className="flex gap-3">
-                  <span className="text-primary-600 mt-1.5 flex-shrink-0">•</span>
+                  <span className="text-primary-500 mt-1.5 flex-shrink-0">•</span>
                   <span className="leading-relaxed">
                     Certain services on Brooch, such as premium features, highlighted listings, or advertising,
                     may require payment.
                   </span>
                 </li>
                 <li className="flex gap-3">
-                  <span className="text-primary-600 mt-1.5 flex-shrink-0">•</span>
+                  <span className="text-primary-500 mt-1.5 flex-shrink-0">•</span>
                   <span className="leading-relaxed">
                     Payments must be made through secure and authorized channels provided by Brooch. We do not
                     accept responsibility for any payments made outside the platform.
                   </span>
                 </li>
                 <li className="flex gap-3">
-                  <span className="text-primary-600 mt-1.5 flex-shrink-0">•</span>
+                  <span className="text-primary-500 mt-1.5 flex-shrink-0">•</span>
                   <span className="leading-relaxed">
                     All payments are non-refundable unless otherwise stated in a specific service agreement.
                   </span>
                 </li>
                 <li className="flex gap-3">
-                  <span className="text-primary-600 mt-1.5 flex-shrink-0">•</span>
+                  <span className="text-primary-500 mt-1.5 flex-shrink-0">•</span>
                   <span className="leading-relaxed">
                     By making a payment, you confirm that you are authorized to use the payment method and that
                     the information provided is accurate.
@@ -349,32 +349,32 @@ export default function TermsContent() {
               </p>
               <ul className="space-y-4 text-gray-700">
                 <li className="flex gap-3">
-                  <span className="text-primary-600 mt-1.5 flex-shrink-0">•</span>
+                  <span className="text-primary-500 mt-1.5 flex-shrink-0">•</span>
                   <span className="leading-relaxed">
                     Post fake, duplicate, or misleading property listings.
                   </span>
                 </li>
                 <li className="flex gap-3">
-                  <span className="text-primary-600 mt-1.5 flex-shrink-0">•</span>
+                  <span className="text-primary-500 mt-1.5 flex-shrink-0">•</span>
                   <span className="leading-relaxed">
                     Pretend to be another person, company, or agent.
                   </span>
                 </li>
                 <li className="flex gap-3">
-                  <span className="text-primary-600 mt-1.5 flex-shrink-0">•</span>
+                  <span className="text-primary-500 mt-1.5 flex-shrink-0">•</span>
                   <span className="leading-relaxed">
                     Upload harmful files, malware, or content intended to disrupt the platform.
                   </span>
                 </li>
                 <li className="flex gap-3">
-                  <span className="text-primary-600 mt-1.5 flex-shrink-0">•</span>
+                  <span className="text-primary-500 mt-1.5 flex-shrink-0">•</span>
                   <span className="leading-relaxed">
                     Engage in illegal activities, such as money laundering, advance-fee scams, or property
                     fraud.
                   </span>
                 </li>
                 <li className="flex gap-3">
-                  <span className="text-primary-600 mt-1.5 flex-shrink-0">•</span>
+                  <span className="text-primary-500 mt-1.5 flex-shrink-0">•</span>
                   <span className="leading-relaxed">
                     Circumvent security systems, manipulate reviews, or misuse Brooch services in any way.
                   </span>
@@ -394,20 +394,20 @@ export default function TermsContent() {
               </p>
               <ul className="space-y-4 text-gray-700">
                 <li className="flex gap-3">
-                  <span className="text-primary-600 mt-1.5 flex-shrink-0">•</span>
+                  <span className="text-primary-500 mt-1.5 flex-shrink-0">•</span>
                   <span className="leading-relaxed">
                     We cannot guarantee the accuracy, quality, or availability of listings provided by users.
                   </span>
                 </li>
                 <li className="flex gap-3">
-                  <span className="text-primary-600 mt-1.5 flex-shrink-0">•</span>
+                  <span className="text-primary-500 mt-1.5 flex-shrink-0">•</span>
                   <span className="leading-relaxed">
                     We are not responsible for disputes, losses, or damages resulting from property transactions
                     or agreements between users.
                   </span>
                 </li>
                 <li className="flex gap-3">
-                  <span className="text-primary-600 mt-1.5 flex-shrink-0">•</span>
+                  <span className="text-primary-500 mt-1.5 flex-shrink-0">•</span>
                   <span className="leading-relaxed">
                     While we strive to keep the platform safe and secure, we do not accept liability for
                     technical interruptions, delays, or errors caused by third-party services.
@@ -421,14 +421,14 @@ export default function TermsContent() {
               <h3 className="text-2xl font-bold text-primary-500 mb-4">Account Termination</h3>
               <ul className="space-y-4 text-gray-700">
                 <li className="flex gap-3">
-                  <span className="text-primary-600 mt-1.5 flex-shrink-0">•</span>
+                  <span className="text-primary-500 mt-1.5 flex-shrink-0">•</span>
                   <span className="leading-relaxed">
                     Brooch reserves the right to suspend or permanently terminate any account that violates
                     these Terms & Conditions, misuses the platform, or engages in fraudulent activities.
                   </span>
                 </li>
                 <li className="flex gap-3">
-                  <span className="text-primary-600 mt-1.5 flex-shrink-0">•</span>
+                  <span className="text-primary-500 mt-1.5 flex-shrink-0">•</span>
                   <span className="leading-relaxed">
                     Users may request account deletion at any time by contacting Brooch support. Once deleted,
                     your listings and data will no longer be visible on the platform, though some information
