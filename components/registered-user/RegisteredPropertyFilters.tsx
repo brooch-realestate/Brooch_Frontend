@@ -93,7 +93,7 @@ export default function RegisteredPropertyFilters({
                     handleInputChange('location', location);
                     setIsLocationOpen(false);
                   }}
-                  className="w-full px-4 py-2 text-left text-sm text-gray-900 hover:bg-gray-50 first:rounded-t-lg last:rounded-b-lg"
+                  className="w-full px-4 py-2 text-left text-sm text-gray-900 hover:bg-primary-500 hover:text-white first:rounded-t-lg last:rounded-b-lg transition-colors"
                 >
                   {location}
                 </button>
@@ -116,7 +116,7 @@ export default function RegisteredPropertyFilters({
                 name="datePosted"
                 checked={filters.datePosted.includes(option)}
                 onChange={() => handleCheckboxChange('datePosted', option)}
-                className="w-4 h-4 text-primary-500 border-gray-300 focus:ring-primary-500"
+                className="w-4 h-4 accent-primary-500 border-gray-300 focus:ring-primary-500"
               />
               <span className="ml-3 text-sm text-gray-700">{option}</span>
             </label>
@@ -136,7 +136,7 @@ export default function RegisteredPropertyFilters({
                 type="checkbox"
                 checked={filters.propertyTypes.includes(option)}
                 onChange={() => handleCheckboxChange('propertyTypes', option)}
-                className="w-4 h-4 text-primary-500 border-gray-300 rounded focus:ring-primary-500"
+                className="w-4 h-4 accent-primary-500 border-gray-300 rounded focus:ring-primary-500"
               />
               <span className="ml-3 text-sm text-gray-700">{option}</span>
             </label>
@@ -156,7 +156,7 @@ export default function RegisteredPropertyFilters({
                 type="checkbox"
                 checked={filters.bedrooms.includes(option)}
                 onChange={() => handleCheckboxChange('bedrooms', option)}
-                className="w-4 h-4 text-primary-500 border-gray-300 rounded focus:ring-primary-500"
+                className="w-4 h-4 accent-primary-500 border-gray-300 rounded focus:ring-primary-500"
               />
               <span className="ml-3 text-sm text-gray-700">{option}</span>
             </label>
@@ -176,7 +176,7 @@ export default function RegisteredPropertyFilters({
                 type="checkbox"
                 checked={filters.features.includes(option)}
                 onChange={() => handleCheckboxChange('features', option)}
-                className="w-4 h-4 text-primary-500 border-gray-300 rounded focus:ring-primary-500"
+                className="w-4 h-4 accent-primary-500 border-gray-300 rounded focus:ring-primary-500"
               />
               <span className="ml-3 text-sm text-gray-700">{option}</span>
             </label>
@@ -220,7 +220,7 @@ export default function RegisteredPropertyFilters({
             type="checkbox"
             checked={filters.negotiable}
             onChange={(e) => handleInputChange('negotiable', e.target.checked)}
-            className="w-4 h-4 text-primary-500 border-gray-300 rounded focus:ring-primary-500"
+            className="w-4 h-4 accent-primary-500 border-gray-300 rounded focus:ring-primary-500"
           />
           <span className="ml-3 text-sm text-gray-700">Negotiable</span>
         </label>
