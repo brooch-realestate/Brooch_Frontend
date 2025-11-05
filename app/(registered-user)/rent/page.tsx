@@ -2,7 +2,7 @@
 
 import { useState, useEffect } from 'react';
 import RegisteredNavbar from '@/components/registered-user/RegisteredNavbar';
-import RegisteredBuyPageHeading from '@/components/registered-user/RegisteredBuyPageHeading';
+import RegisteredPageHeading from '@/components/registered-user/RegisteredPageHeading';
 import RegisteredPropertyFilters, {
   PropertyFilterValues,
 } from '@/components/registered-user/RegisteredPropertyFilters';
@@ -48,13 +48,13 @@ export default function RegisteredUserRentPage() {
 
   const [filters, setFilters] = useState<PropertyFilterValues>({
     location: 'Lagos',
-    datePosted: ['Last 7 days'],
-    propertyTypes: ['Apartment', 'Studio Apartment', 'Room'],
-    bedrooms: ['1 Bedroom', '2 Bedroom'],
-    features: ['Balcony', 'Terrace'],
+    datePosted: [],
+    propertyTypes: [],
+    bedrooms: [],
+    features: [],
     priceFrom: '',
     priceTo: '',
-    negotiable: true,
+    negotiable: false,
   });
 
   const [currentSort, setCurrentSort] = useState('newest');
@@ -157,7 +157,9 @@ export default function RegisteredUserRentPage() {
         messageCount={5}
       />
       
-      <RegisteredBuyPageHeading
+      <RegisteredPageHeading
+        breadcrumbText="Rent"
+        title="Properties for rent"
         totalProperties={filteredProperties.length}
         currentSort={currentSort}
         onSortChange={setCurrentSort}

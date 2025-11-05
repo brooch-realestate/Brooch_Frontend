@@ -3,17 +3,21 @@
 import Link from 'next/link';
 import Image from 'next/image';
 
-interface RegisteredBuyPageHeadingProps {
+interface RegisteredPageHeadingProps {
+  breadcrumbText: string;
+  title: string;
   totalProperties: number;
   currentSort: string;
   onSortChange: (sort: string) => void;
 }
 
-export default function RegisteredBuyPageHeading({
+export default function RegisteredPageHeading({
+  breadcrumbText,
+  title,
   totalProperties,
   currentSort,
   onSortChange,
-}: RegisteredBuyPageHeadingProps) {
+}: RegisteredPageHeadingProps) {
   return (
     <div className=" border-gray-200">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6">
@@ -29,14 +33,14 @@ export default function RegisteredBuyPageHeading({
             height={16}
             className="w-4 h-4"
           />
-          <span className="text-primary-500 font-medium">Buy</span>
+          <span className="text-primary-500 font-medium">{breadcrumbText}</span>
         </div>
 
         {/* Title and Sort */}
         <div className="flex items-center justify-between">
           <div>
             <h1 className="text-3xl font-bold text-gray-900 mb-2">
-              Properties for rent
+              {title}
             </h1>
             <p className="text-gray-600">Total {totalProperties}</p>
           </div>

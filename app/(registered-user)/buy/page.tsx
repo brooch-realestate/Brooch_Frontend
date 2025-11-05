@@ -2,7 +2,7 @@
 
 import { useState, useEffect } from 'react';
 import RegisteredNavbar from '@/components/registered-user/RegisteredNavbar';
-import RegisteredBuyPageHeading from '@/components/registered-user/RegisteredBuyPageHeading';
+import RegisteredPageHeading from '@/components/registered-user/RegisteredPageHeading';
 import RegisteredPropertyFilters, {
   PropertyFilterValues,
 } from '@/components/registered-user/RegisteredPropertyFilters';
@@ -46,13 +46,13 @@ export default function RegisteredUserBuyPage() {
 
   const [filters, setFilters] = useState<PropertyFilterValues>({
     location: 'Lagos',
-    datePosted: ['Last 7 days'],
-    propertyTypes: ['Apartment', 'Studio Apartment', 'Room'],
-    bedrooms: ['1 Bedroom', '2 Bedroom'],
-    features: ['Balcony', 'Terrace'],
+    datePosted: [],
+    propertyTypes: [],
+    bedrooms: [],
+    features: [],
     priceFrom: '',
     priceTo: '',
-    negotiable: true,
+    negotiable: false,
   });
 
   const [currentSort, setCurrentSort] = useState('newest');
@@ -60,7 +60,7 @@ export default function RegisteredUserBuyPage() {
   const [currentPage, setCurrentPage] = useState(1);
   const [filteredProperties, setFilteredProperties] = useState<Property[]>([]);
 
-  // Apply filters and sorting
+  // filters and sorting
   useEffect(() => {
     let result = [...allProperties];
 
@@ -155,7 +155,9 @@ export default function RegisteredUserBuyPage() {
         messageCount={5}
       />
       
-      <RegisteredBuyPageHeading
+      <RegisteredPageHeading
+        breadcrumbText="Buy"
+        title="Properties for sale"
         totalProperties={filteredProperties.length}
         currentSort={currentSort}
         onSortChange={setCurrentSort}
