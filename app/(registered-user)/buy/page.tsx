@@ -3,9 +3,9 @@
 import { useState, useEffect } from 'react';
 import RegisteredNavbar from '@/components/registered-user/RegisteredNavbar';
 import RegisteredPageHeading from '@/components/registered-user/RegisteredPageHeading';
-import RegisteredPropertyFilters, {
-  PropertyFilterValues,
-} from '@/components/registered-user/RegisteredPropertyFilters';
+import RegisteredPropertyBuyFilters, {
+  BuyPropertyFilterValues,
+} from '@/components/registered-user/RegisteredPropertyBuyFilters';
 import RegisteredPropertyGrid from '@/components/registered-user/RegisteredPropertyGrid';
 import Footer from '@/components/landing/Footer';
 import propertiesData from '@/data/properties.json';
@@ -44,14 +44,12 @@ export default function RegisteredUserBuyPage() {
     }))
   );
 
-  const [filters, setFilters] = useState<PropertyFilterValues>({
+  const [filters, setFilters] = useState<BuyPropertyFilterValues>({
     location: 'Lagos',
     datePosted: [],
     propertyTypes: [],
     bedrooms: [],
-    features: [],
-    priceFrom: '',
-    priceTo: '',
+    priceRange: [0, 100000000],
     negotiable: false,
   });
 
@@ -73,7 +71,7 @@ export default function RegisteredUserBuyPage() {
 
     // Filter by bedrooms
     if (filters.bedrooms.length > 0) {
-      const bedroomNumbers = filters.bedrooms.map(b => {
+      const bedroomNumbers = filters.bedrooms.map((b: string) => {
         const match = b.match(/\d+/);
         return match ? parseInt(match[0]) : 0;
       });
@@ -83,14 +81,10 @@ export default function RegisteredUserBuyPage() {
     }
 
     // Filter by price range
-    if (filters.priceFrom) {
-      const minPrice = parseFloat(filters.priceFrom.replace(/,/g, ''));
-      result = result.filter(property => property.price >= minPrice);
-    }
-    if (filters.priceTo) {
-      const maxPrice = parseFloat(filters.priceTo.replace(/,/g, ''));
-      result = result.filter(property => property.price <= maxPrice);
-    }
+    const [minPrice, maxPrice] = filters.priceRange;
+    result = result.filter(property => 
+      property.price >= minPrice && property.price <= maxPrice
+    );
 
     // Apply sorting
     switch (currentSort) {
@@ -115,7 +109,7 @@ export default function RegisteredUserBuyPage() {
     setCurrentPage(1); // Reset to first page when filters change
   }, [filters, currentSort, allProperties]);
 
-  const handleFilterChange = (newFilters: PropertyFilterValues) => {
+  const handleFilterChange = (newFilters: BuyPropertyFilterValues) => {
     setFilters(newFilters);
   };
 
@@ -125,9 +119,7 @@ export default function RegisteredUserBuyPage() {
       datePosted: [],
       propertyTypes: [],
       bedrooms: [],
-      features: [],
-      priceFrom: '',
-      priceTo: '',
+      priceRange: [0, 100000000],
       negotiable: false,
     });
   };
@@ -167,7 +159,7 @@ export default function RegisteredUserBuyPage() {
         <div className="grid grid-cols-1 lg:grid-cols-[320px_1fr] gap-8">
           {/* Filters Sidebar */}
           <div>
-            <RegisteredPropertyFilters
+            <RegisteredPropertyBuyFilters
               filters={filters}
               onFilterChange={handleFilterChange}
               onReset={handleResetFilters}

@@ -3,9 +3,9 @@
 import { useState, useEffect } from 'react';
 import RegisteredNavbar from '@/components/registered-user/RegisteredNavbar';
 import RegisteredPageHeading from '@/components/registered-user/RegisteredPageHeading';
-import RegisteredPropertyFilters, {
+import RegisteredPropertyRentFilters, {
   PropertyFilterValues,
-} from '@/components/registered-user/RegisteredPropertyFilters';
+} from '@/components/registered-user/RegisteredPropertyRentFilters';
 import RegisteredPropertyGrid from '@/components/registered-user/RegisteredPropertyGrid';
 import Footer from '@/components/landing/Footer';
 import propertiesData from '@/data/properties.json';
@@ -169,7 +169,7 @@ export default function RegisteredUserRentPage() {
         <div className="grid grid-cols-1 lg:grid-cols-[320px_1fr] gap-8">
           {/* Filters Sidebar */}
           <div>
-            <RegisteredPropertyFilters
+            <RegisteredPropertyRentFilters
               filters={filters}
               onFilterChange={handleFilterChange}
               onReset={handleResetFilters}
