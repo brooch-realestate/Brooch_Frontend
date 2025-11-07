@@ -173,7 +173,7 @@ export default function RegisteredPropertyGrid({
                     {formatPrice(property)}
                   </p>
                 </div>
-                <Link href={`/property/${property.id}`}>
+                <Link href={`/property-details/${property.id}`}>
                   <Button
                     variant="outline"
                     className="font-semibold"
