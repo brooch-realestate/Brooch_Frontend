@@ -1,6 +1,6 @@
 'use client';
 
-import { Slider } from '@/components/ui/slider';
+import { useState, useRef, useEffect } from 'react';
 
 interface PriceRangeSliderProps {
   value: [number, number];
@@ -17,62 +17,134 @@ export default function PriceRangeSlider({
   max = 100000000,
   step = 100000,
 }: PriceRangeSliderProps) {
+  const containerRef = useRef<HTMLDivElement>(null);
+  const [isDragging, setIsDragging] = useState<'min' | 'max' | null>(null);
+
+  // Generate random tower heights for skyline effect
+  const towerCount = 60;
+  const towerHeights = useRef<number[]>(
+    Array.from({ length: towerCount }, () => Math.random() * 40 + 20)
+  ).current;
+
+  // Calculate positions as percentages
+  const minPercent = ((value[0] - min) / (max - min)) * 100;
+  const maxPercent = ((value[1] - min) / (max - min)) * 100;
+
+  const handleMouseDown = (thumb: 'min' | 'max') => (e: React.MouseEvent) => {
+    e.preventDefault();
+    setIsDragging(thumb);
+  };
+
+  const handleMouseMove = (e: MouseEvent) => {
+    if (!isDragging || !containerRef.current) return;
+
+    const rect = containerRef.current.getBoundingClientRect();
+    const x = Math.max(0, Math.min(e.clientX - rect.left, rect.width));
+    const percent = (x / rect.width) * 100;
+    const newValue = min + (percent / 100) * (max - min);
+    const steppedValue = Math.round(newValue / step) * step;
+
+    if (isDragging === 'min') {
+      const clampedValue = Math.min(steppedValue, value[1] - step);
+      onValueChange([Math.max(min, clampedValue), value[1]]);
+    } else {
+      const clampedValue = Math.max(steppedValue, value[0] + step);
+      onValueChange([value[0], Math.min(max, clampedValue)]);
+    }
+  };
+
+  const handleMouseUp = () => {
+    setIsDragging(null);
+  };
+
+  const handleTouchMove = (e: TouchEvent) => {
+    if (!isDragging || !containerRef.current) return;
+
+    const touch = e.touches[0];
+    const rect = containerRef.current.getBoundingClientRect();
+    const x = Math.max(0, Math.min(touch.clientX - rect.left, rect.width));
+    const percent = (x / rect.width) * 100;
+    const newValue = min + (percent / 100) * (max - min);
+    const steppedValue = Math.round(newValue / step) * step;
+
+    if (isDragging === 'min') {
+      const clampedValue = Math.min(steppedValue, value[1] - step);
+      onValueChange([Math.max(min, clampedValue), value[1]]);
+    } else {
+      const clampedValue = Math.max(steppedValue, value[0] + step);
+      onValueChange([value[0], Math.min(max, clampedValue)]);
+    }
+  };
+
+  useEffect(() => {
+    if (isDragging) {
+      document.addEventListener('mousemove', handleMouseMove);
+      document.addEventListener('mouseup', handleMouseUp);
+      document.addEventListener('touchmove', handleTouchMove);
+      document.addEventListener('touchend', handleMouseUp);
+
+      return () => {
+        document.removeEventListener('mousemove', handleMouseMove);
+        document.removeEventListener('mouseup', handleMouseUp);
+        document.removeEventListener('touchmove', handleTouchMove);
+        document.removeEventListener('touchend', handleMouseUp);
+      };
+    }
+  }, [isDragging, value]);
+
   return (
-    <div className="relative">
-      {/* City Skyline Background */}
-      <div className="absolute bottom-0 left-0 right-0 h-16 pointer-events-none">
-        <svg
-          viewBox="0 0 400 60"
-          className="w-full h-full"
-          preserveAspectRatio="none"
+    <div className="relative py-4">
+      {/* Towers Container */}
+      <div
+        ref={containerRef}
+        className="relative h-16 cursor-pointer select-none"
+        style={{ touchAction: 'none' }}
+      >
+        {/* Tower Bars */}
+        <div className="absolute bottom-0 left-0 right-0 flex h-full">
+          {towerHeights.map((height, index) => {
+            const towerPercent = (index / (towerCount - 1)) * 100;
+            const isActive = towerPercent >= minPercent && towerPercent <= maxPercent;
+
+            return (
+              <div
+                key={index}
+                className="flex-1 transition-colors duration-150"
+                style={{
+                  height: `${height}%`,
+                  backgroundColor: isActive ? '#74006F' : '#E5E7EB',
+                  alignSelf: 'flex-end',
+                }}
+              />
+            );
+          })}
+        </div>
+
+        {/* Min Thumb (Left) */}
+        <div
+          className="absolute bottom-[-12px] transform -translate-x-1/2 cursor-grab active:cursor-grabbing"
+          style={{ left: `${minPercent}%` }}
+          onMouseDown={handleMouseDown('min')}
+          onTouchStart={(e) => {
+            e.preventDefault();
+            setIsDragging('min');
+          }}
         >
-          {/* Light gray buildings in background */}
-          <g fill="#E5E7EB">
-            <rect x="0" y="35" width="30" height="25" />
-            <rect x="35" y="25" width="25" height="35" />
-            <rect x="65" y="40" width="20" height="20" />
-            <rect x="90" y="30" width="28" height="30" />
-            <rect x="123" y="38" width="22" height="22" />
-            <rect x="150" y="20" width="30" height="40" />
-            <rect x="185" y="35" width="25" height="25" />
-            <rect x="215" y="28" width="32" height="32" />
-            <rect x="252" y="40" width="20" height="20" />
-            <rect x="277" y="32" width="26" height="28" />
-            <rect x="308" y="38" width="24" height="22" />
-            <rect x="337" y="30" width="28" height="30" />
-            <rect x="370" y="42" width="30" height="18" />
-          </g>
+          <div className="w-5 h-5 rounded-full bg-primary-500 shadow-md" />
+        </div>
 
-          {/* Purple/Primary buildings in foreground */}
-          <g fill="#74006F" opacity="0.9">
-            <rect x="45" y="15" width="18" height="45" />
-            <rect x="68" y="20" width="15" height="40" />
-            <rect x="88" y="10" width="20" height="50" />
-            <rect x="113" y="18" width="16" height="42" />
-            <rect x="134" y="8" width="22" height="52" />
-            <rect x="161" y="15" width="18" height="45" />
-            <rect x="184" y="5" width="24" height="55" />
-            <rect x="213" y="12" width="20" height="48" />
-            <rect x="238" y="18" width="17" height="42" />
-            <rect x="260" y="8" width="21" height="52" />
-            <rect x="286" y="15" width="19" height="45" />
-            <rect x="310" y="20" width="16" height="40" />
-            <rect x="331" y="10" width="23" height="50" />
-          </g>
-        </svg>
-      </div>
-
-      {/* Slider */}
-      <div className="relative pt-4 pb-2 px-2">
-        <Slider
-          value={value}
-          onValueChange={onValueChange}
-          min={min}
-          max={max}
-          step={step}
-          minStepsBetweenThumbs={1}
-          className="relative z-10"
-        />
+        {/* Max Thumb (Right) */}
+        <div
+          className="absolute bottom-[-12px] transform -translate-x-1/2 cursor-grab active:cursor-grabbing"
+          style={{ left: `${maxPercent}%` }}
+          onMouseDown={handleMouseDown('max')}
+          onTouchStart={(e) => {
+            e.preventDefault();
+            setIsDragging('max');
+          }}
+        >
+          <div className="w-5 h-5 rounded-full bg-primary-500 shadow-md" />
+        </div>
       </div>
     </div>
   );
