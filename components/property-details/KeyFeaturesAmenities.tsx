@@ -15,7 +15,7 @@ export default function KeyFeaturesAmenities({
   const allItems = [...keyFeatures, ...amenities];
 
   return (
-    <div className="bg-white rounded-lg border border-gray-200 p-6 mt-6">
+    <div className="p-2 mt-6">
       <h2 className="text-2xl font-bold text-gray-900 mb-6">
         Key Features and Amenities
       </h2>

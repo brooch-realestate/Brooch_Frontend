@@ -45,7 +45,7 @@ export default function PropertyDetails({
   };
 
   return (
-    <div className="bg-white rounded-lg border border-gray-200 p-6 mt-6">
+    <div className="p-2 mt-6">
       <h2 className="text-2xl font-bold text-gray-900 mb-6">Details</h2>
 
       <div className="grid grid-cols-1 md:grid-cols-3 gap-x-8 gap-y-6">
