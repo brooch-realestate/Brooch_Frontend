@@ -35,7 +35,7 @@ export default function CustomerReviews({
   };
 
   return (
-    <div className="bg-white rounded-lg border border-gray-200 p-6 mt-6">
+    <div className="p-2 mt-6">
       <h3 className="text-2xl font-bold text-gray-900 mb-6">Customer Reviews</h3>
 
       {/* Existing Reviews */}

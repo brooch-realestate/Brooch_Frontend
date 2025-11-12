@@ -102,11 +102,15 @@ export default function PropertyDetailsHeader({
           aria-label="Add to favorites"
         >
           <Image
-            src={isFavorite ? "/favourite.svg" : "/heart-icon.svg"}
+            src="/favourite.svg"
             alt="Favorite"
             width={24}
             height={24}
-            className="w-6 h-6"
+            className={`w-6 h-6 transition-all duration-200 ${
+              isFavorite 
+                ? 'scale-110 drop-shadow-lg animate-pulse' 
+                : 'opacity-40 hover:opacity-60'
+            }`}
           />
         </button>
 
