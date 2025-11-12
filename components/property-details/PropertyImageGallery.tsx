@@ -55,7 +55,7 @@ export default function PropertyImageGallery({
         </div>
 
         {/* Thumbnails Grid - Right (40%) - 2x2 Grid */}
-        <div className="grid grid-cols-2 grid-rows-2 gap-4">
+        <div className="grid grid-cols-2 grid-rows-2 gap-2 h-full">
           {visibleThumbnails.map((image, index) => {
             const actualIndex = index + 1;
             const isLast = index === 3 && remainingCount > 0;
@@ -70,7 +70,7 @@ export default function PropertyImageGallery({
                     setSelectedImage(actualIndex);
                   }
                 }}
-                className="relative aspect-square rounded-lg overflow-hidden bg-gray-100 hover:opacity-90 transition-opacity"
+                className="relative w-full h-full rounded-lg overflow-hidden bg-gray-100 hover:opacity-90 transition-opacity"
               >
                 <Image
                   src={image}

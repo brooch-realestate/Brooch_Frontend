@@ -12,14 +12,14 @@
     "totalReviews": 256,
     "detailReviews": 5,
     "images": [
-      "/property-1.jpg",
-      "/property-2.jpg",
-      "/property-3.jpg",
-      "/property-4.jpg",
-      "/property-5.jpg",
-      "/property-6.jpg",
-      "/property-7.jpg",
-      "/property-8.jpg"
+      "/prop-details01.png",
+      "/prop-details02.png",
+      "/prop-details03.png",
+      "/prop-details04.png",
+      "/prop-details05.png",
+      "/prop-details06.png",
+      "/Feat-prop01.png",
+      "/Feat-prop02.png"
     ],
     "hasVideo": true,
     "listingType": "For Sale",
@@ -100,11 +100,11 @@
     "totalReviews": 189,
     "detailReviews": 5,
     "images": [
-      "/property-2.jpg",
-      "/property-1.jpg",
-      "/property-3.jpg",
-      "/property-4.jpg",
-      "/property-5.jpg"
+      "/Feat-prop02.png",
+      "/Feat-prop01.png",
+      "/Feat-prop03.png",
+      "/house-image2.png",
+      "/house-image-3.png"
     ],
     "hasVideo": false,
     "listingType": "For Sale",
@@ -174,12 +174,12 @@
     "totalReviews": 142,
     "detailReviews": 5,
     "images": [
-      "/property-3.jpg",
-      "/property-1.jpg",
-      "/property-2.jpg",
-      "/property-4.jpg",
-      "/property-5.jpg",
-      "/property-6.jpg"
+      "/Feat-prop03.png",
+      "/Feat-prop01.png",
+      "/Feat-prop02.png",
+      "/house-image-4.png",
+      "/house-image-3.png",
+      "/house-image2.png"
     ],
     "hasVideo": true,
     "listingType": "For Sale",
@@ -249,10 +249,10 @@
     "totalReviews": 98,
     "detailReviews": 5,
     "images": [
-      "/property-4.jpg",
-      "/property-1.jpg",
-      "/property-2.jpg",
-      "/property-3.jpg"
+      "/house-image-4.png",
+      "/house-image-3.png",
+      "/house-image2.png",
+      "/Feat-prop01.png"
     ],
     "hasVideo": false,
     "listingType": "For Rent",
@@ -322,12 +322,12 @@
     "totalReviews": 87,
     "detailReviews": 5,
     "images": [
-      "/property-5.jpg",
-      "/property-1.jpg",
-      "/property-2.jpg",
-      "/property-3.jpg",
-      "/property-4.jpg",
-      "/property-6.jpg"
+      "/prop-details01.png",
+      "/prop-details02.png",
+      "/prop-details03.png",
+      "/prop-details04.png",
+      "/prop-details05.png",
+      "/prop-details06.png"
     ],
     "hasVideo": true,
     "listingType": "For Sale",

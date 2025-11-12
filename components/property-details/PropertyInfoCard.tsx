@@ -32,7 +32,7 @@ export default function PropertyInfoCard({
   };
 
   return (
-    <div className="bg-white rounded-lg border border-gray-200 p-6 sticky top-24">
+    <div className="bg-white rounded-lg border border-gray-200 p-6  top-24">
       {/* Title */}
       <h3 className="text-xl font-bold text-gray-900 mb-3">{title}</h3>
 

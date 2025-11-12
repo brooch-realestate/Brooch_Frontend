@@ -111,7 +111,7 @@ export default function PropertyDetailsPage() {
           onToggleFavorite={handleToggleFavorite}
           isFavorite={isFavorite}
         />
-
+          <div className='border p-4 rounded-lg bg-white'>
         {/* Image Gallery */}
         <PropertyImageGallery
           images={property.images}
@@ -119,9 +119,9 @@ export default function PropertyDetailsPage() {
           propertyTitle={property.title}
         />
 
-        {/* Two Column Layout */}
-        <div className="grid grid-cols-1 lg:grid-cols-[1fr_400px] gap-8">
-          {/* Left Column */}
+        {/* Two Column Layout: 60% Left | 33% Right */}
+        <div className="grid grid-cols-1 lg:grid-cols-[2fr_1fr] gap-8">
+          {/* Left Column - 60% */}
           <div>
             {/* Description */}
             <PropertyDescription
@@ -150,17 +150,10 @@ export default function PropertyDetailsPage() {
               listingId={property.listingId || property.id}
             />
 
-            {/* Key Features & Amenities */}
+            {/* Key Features & Amenities - Single Column */}
             <KeyFeaturesAmenities
               keyFeatures={property.keyFeatures}
               amenities={property.amenities}
-            />
-
-            {/* Location Map - Full Width */}
-            <LocationMap
-              propertyTitle={property.title}
-              address={property.location.fullAddress}
-              propertyImage={property.images[0]}
             />
 
             {/* Customer Reviews */}
@@ -173,7 +166,7 @@ export default function PropertyDetailsPage() {
             <SimilarProperties properties={similarProperties} />
           </div>
 
-          {/* Right Column - Info Card & Agent Details */}
+          {/* Right Column - Info Card & Agent Details & Inspection & Map */}
           <div>
             <PropertyInfoCard
               title={property.title}
@@ -195,16 +188,23 @@ export default function PropertyDetailsPage() {
               email="adejohnson@gmail.com"
             />
 
-            {/* Inspection Schedule in sidebar */}
+            {/* Inspection Schedule */}
             <InspectionSchedule
               days={property.inspection.days}
               time={property.inspection.time}
               onSchedule={handleScheduleViewing}
             />
+
+            {/* Location Map */}
+            <LocationMap
+              propertyTitle={property.title}
+              address={property.location.fullAddress}
+              propertyImage={property.images[0]}
+            />
           </div>
         </div>
       </div>
-
+              </div>
       <Footer />
     </div>
   );
