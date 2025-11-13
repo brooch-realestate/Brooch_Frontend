@@ -150,7 +150,7 @@ export default function PropertyDetailsPage() {
               listingId={property.listingId || property.id}
             />
 
-            {/* Key Features & Amenities - Single Column */}
+            {/* Key Features & Amenities */}
             <KeyFeaturesAmenities
               keyFeatures={property.keyFeatures}
               amenities={property.amenities}

@@ -11,8 +11,8 @@ export default function KeyFeaturesAmenities({
   keyFeatures,
   amenities,
 }: KeyFeaturesAmenitiesProps) {
-  // Combine all features and amenities into one list
-  const allItems = [...keyFeatures, ...amenities];
+  // Combine features and amenities, limit to 7 items
+  const allItems = [...keyFeatures, ...amenities].slice(0, 7);
 
   return (
     <div className="p-2 mt-6">
@@ -20,12 +20,12 @@ export default function KeyFeaturesAmenities({
         Key Features and Amenities
       </h2>
       
-      {/* Single Column List */}
+      {/* Single Column List - Max 7 items */}
       <div className="space-y-3">
         {allItems.map((item, index) => (
           <div
             key={index}
-            className="flex items-center gap-3 pl-4 border-l-2 border-primary-500"
+            className="flex items-center gap-3 px-4 py-3 bg-accent-100 rounded-lg border-l-4 border-primary-500 hover:bg-accent-200 transition-colors duration-200"
           >
             <Image
               src="/features-icon.svg"
