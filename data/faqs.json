@@ -1,17 +1,92 @@
 [
     {
-        "id": 1,
+        "id": "1",
         "question": "What is Brooch?",
-        "answer": "Brooch is a property marketplace that connects buyers, renters, owners, developers, and realtors on one trusted platform with verified listings."
+        "answer": "Brooch is a property marketplace that connects buyers, renters, owners, developers, and realtors on one trusted platform with verified listings.",
+        "category": "Overview"
     },
     {
-        "id": 2,
+        "id": "2",
         "question": "Is Brooch available outside Nigeria?",
-        "answer": "Right now, Brooch is focused on the Nigerian market. More regions may be added later."
+        "answer": "Right now, Brooch is focused on the Nigerian market. More regions may be added later.",
+        "category": "Overview"
     },
     {
-        "id": 3,
+        "id": "3",
         "question": "Do I need an account to search for properties?",
-        "answer": "You can browse listings without an account, but creating one lets you save searches, bookmark properties, and chat directly with owners and agents."
+        "answer": "You can browse listings without an account, but creating one lets you save searches, bookmark properties, and chat directly with owners and agents.",
+        "category": "Overview"
+    },
+    {
+        "id": "4",
+        "question": "How do I list my property?",
+        "answer": "Create an account, go to the List section and follow the prompts. You will be guided to provide photos and necessary details.",
+        "category": "Overview"
+    },
+    {
+        "id": "5",
+        "question": "How long do listings stay active?",
+        "answer": "Listings remain active until the owner or agent marks them as sold/rented or removes them.",
+        "category": "Overview"
+    },
+    {
+        "id": "6",
+        "question": "How do I report a fake listing?",
+        "answer": "Use the report action on the property details page or contact our support team directly.",
+        "category": "Overview"
+    },
+    {
+        "id": "7",
+        "question": "What payment methods are accepted?",
+        "answer": "Payment is handled between buyer and seller; Brooch does not process payments directly yet.",
+        "category": "Overview"
+    },
+    {
+        "id": "8",
+        "question": "Are properties verified?",
+        "answer": "We perform basic verification but always recommend due diligence before any transaction.",
+        "category": "Overview"
+    },
+    {
+        "id": "9",
+        "question": "Can I save properties?",
+        "answer": "Yes — create an account to bookmark and save properties for later.",
+        "category": "Overview"
+    },
+    {
+        "id": "10",
+        "question": "How do I contact a seller or agent?",
+        "answer": "Open the property details and use the contact options to message or call the agent/owner.",
+        "category": "Overview"
+    },
+    {
+        "id": "11",
+        "question": "Can I schedule a viewing?",
+        "answer": "Yes — many listings provide scheduling options; otherwise contact the agent to arrange a viewing.",
+        "category": "Overview"
+    },
+    {
+        "id": "12",
+        "question": "Do you support international currencies?",
+        "answer": "We currently display listings in NGN and USD where provided by listers.",
+        "category": "Overview"
+    },
+    {
+        "id": "13",
+        "question": "Can I edit my listing after publishing?",
+        "answer": "Yes — go to your dashboard and edit the listing to update images, price, or description.",
+        "category": "Overview"
+    },
+    {
+        "id": "14",
+        "question": "Is there a fee to list on Brooch?",
+        "answer": "Listing fees (if any) will be displayed during the list creation process.",
+        "category": "Overview"
+    },
+    {
+        "id": "15",
+        "question": "How do I delete my account?",
+        "answer": "Contact support to request account deletion and data removal.",
+        "category": "Overview"
     }
 ]

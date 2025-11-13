@@ -1,0 +1,387 @@
+[
+  {
+    "id": "1",
+    "title": "Duplex In Lekki",
+    "category": "Housing",
+    "location": {
+      "city": "Lagos",
+      "state": "Nigeria",
+      "fullAddress": "10, Fola Osibo Road, Lekki Phase 1, Lagos, Nigeria"
+    },
+    "rating": 4.58,
+    "totalReviews": 256,
+    "detailReviews": 5,
+    "images": [
+      "/prop-details01.png",
+      "/prop-details02.png",
+      "/prop-details03.png",
+      "/prop-details04.png",
+      "/prop-details05.png",
+      "/prop-details06.png",
+      "/Feat-prop01.png",
+      "/Feat-prop02.png"
+    ],
+    "hasVideo": true,
+    "listingType": "For Sale",
+    "price": 39000000,
+    "pricePerSqFt": 1200,
+    "currency": "NGN",
+    "bedrooms": 4,
+    "bathrooms": 3,
+    "area": 2500,
+    "areaUnit": "Square Feet",
+    "description": "This modern 4-bedroom duplex is located in the heart of Lekki Phase 1, offering both comfort and convenience. With spacious living areas, fitted kitchen cabinets, and well-ventilated rooms, it's perfect for families or young professionals. The property is within close proximity to schools, shopping malls, and major roads, making daily commutes hassle-free.",
+    "propertyType": "Housing",
+    "furnishing": "Fully furnished",
+    "developer": "Brooch Property Holdings Ltd",
+    "floorSize": 1119,
+    "floorSizeUnit": "sqft",
+    "totalUnits": 300,
+    "tenant": "Until 27 Nov 2024",
+    "top": "Dec 2022",
+    "tenure": "99 year leasehold",
+    "listingId": "210271231",
+    "listingDate": "16 Sept 2025",
+    "keyFeatures": [
+      "24/7 Security",
+      "Ample Parking Space",
+      "Modern Fitted Kitchen",
+      "Spacious Living Room",
+      "Well-Ventilated Rooms",
+      "Close to Major Roads",
+      "Gated Estate",
+      "Proximity to Schools"
+    ],
+    "amenities": [
+      "Swimming Pool",
+      "Gym & Fitness Center",
+      "Children's Playground",
+      "24-Hour Power Supply",
+      "Water Treatment Plant",
+      "CCTV Surveillance",
+      "Green Areas & Parks",
+      "Jogging Track"
+    ],
+    "inspection": {
+      "days": ["Monday", "Wednesday", "Friday"],
+      "time": "10:00 AM - 4:00 PM"
+    },
+    "mapImage": "/property-map.jpg",
+    "reviews": [
+      {
+        "id": "r1",
+        "userName": "John Doe",
+        "userImage": "/john-customer.jpg",
+        "rating": 5,
+        "date": "2 weeks ago",
+        "comment": "Excellent property! The location is perfect and the amenities are top-notch. Highly recommend for families looking for a secure and comfortable home."
+      },
+      {
+        "id": "r2",
+        "userName": "James Smith",
+        "userImage": "/james-customer2.jpg",
+        "rating": 4,
+        "date": "1 month ago",
+        "comment": "Great property with modern finishes. The only downside is the traffic during rush hours, but overall it's a fantastic place to live."
+      }
+    ],
+    "agentId": "agent-1"
+  },
+  {
+    "id": "2",
+    "title": "Modern Apartment in Victoria Island",
+    "category": "Housing",
+    "location": {
+      "city": "Lagos",
+      "state": "Nigeria",
+      "fullAddress": "15, Ahmadu Bello Way, Victoria Island, Lagos, Nigeria"
+    },
+    "rating": 4.75,
+    "totalReviews": 189,
+    "detailReviews": 5,
+    "images": [
+      "/Feat-prop02.png",
+      "/Feat-prop01.png",
+      "/Feat-prop03.png",
+      "/house-image2.png",
+      "/house-image-3.png"
+    ],
+    "hasVideo": false,
+    "listingType": "For Sale",
+    "price": 45000000,
+    "pricePerSqFt": 1500,
+    "currency": "NGN",
+    "bedrooms": 3,
+    "bathrooms": 2,
+    "area": 1800,
+    "areaUnit": "Square Feet",
+    "description": "Luxury apartment in the heart of Victoria Island. This modern 3-bedroom apartment features contemporary design, premium finishes, and stunning city views. Perfect for professionals and small families seeking upscale urban living with easy access to business districts.",
+    "keyFeatures": [
+      "Smart Home Technology",
+      "Central AC",
+      "Premium Finishes",
+      "Walk-in Closets",
+      "Balcony with City Views",
+      "Designer Kitchen",
+      "Marble Floors",
+      "24/7 Security"
+    ],
+    "amenities": [
+      "Rooftop Lounge",
+      "State-of-the-art Gym",
+      "Spa & Sauna",
+      "Business Center",
+      "Elevator Access",
+      "Covered Parking",
+      "Power Backup",
+      "Concierge Service"
+    ],
+    "inspection": {
+      "days": ["Tuesday", "Thursday", "Saturday"],
+      "time": "11:00 AM - 5:00 PM"
+    },
+    "mapImage": "/property-map.jpg",
+    "reviews": [
+      {
+        "id": "r3",
+        "userName": "Tunde Bakare",
+        "userImage": "/user-3.jpg",
+        "rating": 5,
+        "date": "1 week ago",
+        "comment": "Absolutely stunning property! The smart home features are incredible and the location is unbeatable."
+      },
+      {
+        "id": "r4",
+        "userName": "Fatima Hassan",
+        "userImage": "/user-4.jpg",
+        "rating": 4,
+        "date": "3 weeks ago",
+        "comment": "Beautiful apartment with great amenities. Only wish it had more storage space."
+      }
+    ],
+    "agentId": "agent-2"
+  },
+  {
+    "id": "3",
+    "title": "Luxury Villa in Ikoyi",
+    "category": "Housing",
+    "location": {
+      "city": "Lagos",
+      "state": "Nigeria",
+      "fullAddress": "45, Banana Island, Ikoyi, Lagos, Nigeria"
+    },
+    "rating": 4.90,
+    "totalReviews": 142,
+    "detailReviews": 5,
+    "images": [
+      "/Feat-prop03.png",
+      "/Feat-prop01.png",
+      "/Feat-prop02.png",
+      "/house-image-4.png",
+      "/house-image-3.png",
+      "/house-image2.png"
+    ],
+    "hasVideo": true,
+    "listingType": "For Sale",
+    "price": 85000000,
+    "pricePerSqFt": 2000,
+    "currency": "NGN",
+    "bedrooms": 5,
+    "bathrooms": 4,
+    "area": 3500,
+    "areaUnit": "Square Feet",
+    "description": "Exceptional waterfront villa on Banana Island. This magnificent 5-bedroom property offers unparalleled luxury, privacy, and breathtaking views. Features include a private pool, home theater, and wine cellar. Perfect for discerning buyers seeking the ultimate in Lagos living.",
+    "keyFeatures": [
+      "Waterfront Location",
+      "Private Pool",
+      "Home Theater",
+      "Wine Cellar",
+      "Staff Quarters",
+      "5-Car Garage",
+      "Smart Home System",
+      "Solar Power"
+    ],
+    "amenities": [
+      "Private Jetty",
+      "Infinity Pool",
+      "Private Gym",
+      "Home Office",
+      "Library",
+      "Landscaped Garden",
+      "24/7 Security",
+      "Backup Generator"
+    ],
+    "inspection": {
+      "days": ["Monday", "Wednesday", "Friday"],
+      "time": "2:00 PM - 6:00 PM"
+    },
+    "mapImage": "/property-map.jpg",
+    "reviews": [
+      {
+        "id": "r5",
+        "userName": "Obi Nnamdi",
+        "userImage": "/user-5.jpg",
+        "rating": 5,
+        "date": "5 days ago",
+        "comment": "This is the dream home! Everything is perfect from the location to the finishes. Worth every penny."
+      },
+      {
+        "id": "r6",
+        "userName": "Amaka Eze",
+        "userImage": "/user-6.jpg",
+        "rating": 5,
+        "date": "2 weeks ago",
+        "comment": "Absolutely gorgeous property. The views are spectacular and the amenities are world-class."
+      }
+    ],
+    "agentId": "agent-3"
+  },
+  {
+    "id": "4",
+    "title": "Cozy Flat in Lekki Phase 2",
+    "category": "Housing",
+    "location": {
+      "city": "Lagos",
+      "state": "Nigeria",
+      "fullAddress": "22, Orchid Hotel Road, Lekki Phase 2, Lagos, Nigeria"
+    },
+    "rating": 4.35,
+    "totalReviews": 98,
+    "detailReviews": 5,
+    "images": [
+      "/house-image-4.png",
+      "/house-image-3.png",
+      "/house-image2.png",
+      "/Feat-prop01.png"
+    ],
+    "hasVideo": false,
+    "listingType": "For Rent",
+    "price": 28000000,
+    "pricePerSqFt": 1100,
+    "currency": "NGN",
+    "bedrooms": 2,
+    "bathrooms": 2,
+    "area": 1200,
+    "areaUnit": "Square Feet",
+    "description": "Charming 2-bedroom flat in a serene environment. Perfect for young professionals or small families. Features modern amenities and is close to shopping centers and entertainment spots. The estate offers excellent security and peaceful surroundings.",
+    "keyFeatures": [
+      "Modern Design",
+      "Open Plan Living",
+      "En-suite Bedrooms",
+      "Balcony",
+      "Fitted Kitchen",
+      "Air Conditioning",
+      "Water Heater",
+      "Secure Estate"
+    ],
+    "amenities": [
+      "Swimming Pool",
+      "Gym Access",
+      "Play Area",
+      "Backup Power",
+      "Parking Space",
+      "Security",
+      "Water Supply",
+      "Waste Management"
+    ],
+    "inspection": {
+      "days": ["Daily"],
+      "time": "9:00 AM - 6:00 PM"
+    },
+    "mapImage": "/property-map.jpg",
+    "reviews": [
+      {
+        "id": "r7",
+        "userName": "Ifeanyi Okonkwo",
+        "userImage": "/user-7.jpg",
+        "rating": 4,
+        "date": "1 month ago",
+        "comment": "Nice property in a quiet neighborhood. Great value for money."
+      },
+      {
+        "id": "r8",
+        "userName": "Grace Mensah",
+        "userImage": "/user-8.jpg",
+        "rating": 4,
+        "date": "6 weeks ago",
+        "comment": "Lovely flat, well-maintained and the landlord is responsive."
+      }
+    ],
+    "agentId": "agent-1"
+  },
+  {
+    "id": "5",
+    "title": "Penthouse in Eko Atlantic",
+    "category": "Housing",
+    "location": {
+      "city": "Lagos",
+      "state": "Nigeria",
+      "fullAddress": "Eko Pearl Towers, Eko Atlantic City, Lagos, Nigeria"
+    },
+    "rating": 4.95,
+    "totalReviews": 87,
+    "detailReviews": 5,
+    "images": [
+      "/prop-details01.png",
+      "/prop-details02.png",
+      "/prop-details03.png",
+      "/prop-details04.png",
+      "/prop-details05.png",
+      "/prop-details06.png"
+    ],
+    "hasVideo": true,
+    "listingType": "For Sale",
+    "price": 120000000,
+    "pricePerSqFt": 2500,
+    "currency": "NGN",
+    "bedrooms": 4,
+    "bathrooms": 5,
+    "area": 4000,
+    "areaUnit": "Square Feet",
+    "description": "Ultra-luxury penthouse in Eko Atlantic City's most prestigious tower. Offers 360-degree panoramic views, private elevator access, and world-class finishes. The epitome of modern waterfront living with unmatched sophistication and exclusivity.",
+    "keyFeatures": [
+      "Private Elevator",
+      "Panoramic Views",
+      "Automated Systems",
+      "Jacuzzi",
+      "Private Terrace",
+      "Wine Storage",
+      "Service Quarters",
+      "Smart Climate Control"
+    ],
+    "amenities": [
+      "Infinity Pool",
+      "Sky Lounge",
+      "Concierge Service",
+      "Valet Parking",
+      "Private Cinema",
+      "Spa & Wellness",
+      "Business Lounge",
+      "Helipad Access"
+    ],
+    "inspection": {
+      "days": ["By Appointment Only"],
+      "time": "Flexible"
+    },
+    "mapImage": "/property-map.jpg",
+    "reviews": [
+      {
+        "id": "r9",
+        "userName": "Kemi Adesina",
+        "userImage": "/user-9.jpg",
+        "rating": 5,
+        "date": "3 days ago",
+        "comment": "Beyond words! This penthouse redefines luxury living in Lagos. Absolutely worth it."
+      },
+      {
+        "id": "r10",
+        "userName": "David Adeleke",
+        "userImage": "/user-10.jpg",
+        "rating": 5,
+        "date": "1 week ago",
+        "comment": "The views alone are worth the price. Incredible property with unmatched amenities."
+      }
+    ],
+    "agentId": "agent-2"
+  }
+]
