@@ -17,19 +17,16 @@ import SimilarProperties from '@/components/property-details/SimilarProperties';
 import propertyDetailsData from '@/data/property-details.json';
 
 export default function PropertyDetailsPage() {
-  // TODO: Replace with actual user data from Auth.js session
   const mockUser = {
     name: "Aramide Lawal",
     email: "aramide@example.com",
   };
 
-  // TODO: Get property ID from URL params and fetch specific property
   const property = propertyDetailsData[0];
   
   const [isFavorite, setIsFavorite] = useState(false);
 
   const handleShare = () => {
-    // TODO: Implement share functionality
     console.log('Share property');
   };
 
@@ -38,21 +35,18 @@ export default function PropertyDetailsPage() {
   };
 
   const handleScheduleViewing = () => {
-    // TODO: Implement schedule viewing functionality
     console.log('Schedule viewing');
   };
 
   const handleSubmitReview = (rating: number, comment: string) => {
-    // TODO: Implement review submission
     console.log('Submit review:', { rating, comment });
   };
 
-  // Mock similar properties (reusing same data for demo)
   const similarProperties = [
     {
       id: '2',
       title: 'Modern Apartment in Victoria Island',
-      image: '/property-2.jpg',
+      image: '/house-image-3.png',
       price: 45000000,
       currency: 'NGN',
       location: 'Victoria Island, Lagos',
@@ -64,7 +58,7 @@ export default function PropertyDetailsPage() {
     {
       id: '3',
       title: 'Luxury Villa in Ikoyi',
-      image: '/property-3.jpg',
+      image: '/house-image-4.png',
       price: 85000000,
       currency: 'NGN',
       location: 'Ikoyi, Lagos',
@@ -76,7 +70,7 @@ export default function PropertyDetailsPage() {
     {
       id: '4',
       title: 'Cozy Flat in Lekki Phase 2',
-      image: '/property-4.jpg',
+      image: '/house-image2.png',
       price: 28000000,
       currency: 'NGN',
       location: 'Lekki Phase 2, Lagos',
@@ -95,9 +89,7 @@ export default function PropertyDetailsPage() {
         messageCount={5}
       />
       
-      {/* Main Content */}
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
-        {/* Header */}
         <PropertyDetailsHeader
           title={property.title}
           category={property.category}
@@ -111,29 +103,25 @@ export default function PropertyDetailsPage() {
           onToggleFavorite={handleToggleFavorite}
           isFavorite={isFavorite}
         />
-          <div className='border p-4 rounded-lg bg-white'>
-        {/* Image Gallery */}
-        <PropertyImageGallery
+        
+        <div className='border p-4 rounded-lg bg-white'>
+          <PropertyImageGallery
           images={property.images}
           hasVideo={property.hasVideo}
           propertyTitle={property.title}
-        />
+          />
 
-        {/* Two Column Layout: 60% Left | 33% Right */}
-        <div className="grid grid-cols-1 lg:grid-cols-[2fr_1fr] gap-8">
-          {/* Left Column - 60% */}
-          <div>
-            {/* Description */}
-            <PropertyDescription
+          <div className="grid grid-cols-1 lg:grid-cols-[2fr_1fr] gap-8">
+            <div>
+              <PropertyDescription
               description={property.description}
               bedrooms={property.bedrooms}
               bathrooms={property.bathrooms}
               area={property.area}
               areaUnit={property.areaUnit}
-            />
+              />
 
-            {/* Details Section */}
-            <PropertyDetails
+              <PropertyDetails
               propertyType={property.propertyType || property.category}
               furnishing={property.furnishing || 'Not specified'}
               costPerSqFt={property.pricePerSqFt}
@@ -148,27 +136,21 @@ export default function PropertyDetailsPage() {
               top={property.top || 'N/A'}
               tenure={property.tenure || 'N/A'}
               listingId={property.listingId || property.id}
-            />
+              />
 
-            {/* Key Features & Amenities */}
-            <KeyFeaturesAmenities
+              <KeyFeaturesAmenities
               keyFeatures={property.keyFeatures}
               amenities={property.amenities}
-            />
+              />
 
-            {/* Customer Reviews */}
-            <CustomerReviews
+              <CustomerReviews
               reviews={property.reviews}
               onSubmitReview={handleSubmitReview}
-            />
+              />
+            </div>
 
-            {/* Similar Properties */}
-            <SimilarProperties properties={similarProperties} />
-          </div>
-
-          {/* Right Column - Info Card & Agent Details & Inspection & Map */}
-          <div>
-            <PropertyInfoCard
+            <div>
+              <PropertyInfoCard
               title={property.title}
               listingType={property.listingType}
               rating={property.rating}
@@ -177,34 +159,34 @@ export default function PropertyDetailsPage() {
               price={property.price}
               pricePerSqFt={property.pricePerSqFt}
               currency={property.currency}
-            />
+              />
 
-            {/* Agent Details */}
-            <AgentDetails
+              <AgentDetails
               name="Ade Johnson"
-              image="/agent-avatar.jpg"
+              image="/Ade.png"
               closedDeals={5}
               phone="(+234) 801 123 4567"
               email="adejohnson@gmail.com"
-            />
+              />
 
-            {/* Inspection Schedule */}
-            <InspectionSchedule
+              <InspectionSchedule
               days={property.inspection.days}
               time={property.inspection.time}
               onSchedule={handleScheduleViewing}
-            />
+              />
 
-            {/* Location Map */}
-            <LocationMap
+              <LocationMap
               propertyTitle={property.title}
               address={property.location.fullAddress}
               propertyImage={property.images[0]}
-            />
+              />
+            </div>
           </div>
-        </div>
-      </div>
-              </div>
+
+          <SimilarProperties properties={similarProperties} />
+        </div> {/* Close border wrapper div */}
+      </div> {/* Close max-w-7xl container */}
+
       <Footer />
     </div>
   );

@@ -11,7 +11,6 @@ export default function KeyFeaturesAmenities({
   keyFeatures,
   amenities,
 }: KeyFeaturesAmenitiesProps) {
-  // Combine features and amenities, limit to 7 items
   const allItems = [...keyFeatures, ...amenities].slice(0, 7);
 
   return (
@@ -20,7 +19,6 @@ export default function KeyFeaturesAmenities({
         Key Features and Amenities
       </h2>
       
-      {/* Single Column List - Max 7 items */}
       <div className="space-y-3">
         {allItems.map((item, index) => (
           <div

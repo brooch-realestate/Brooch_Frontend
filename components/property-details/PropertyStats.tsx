@@ -17,7 +17,6 @@ export default function PropertyStats({
 }: PropertyStatsProps) {
   return (
     <div className="grid grid-cols-3 gap-6 mt-6 pt-6 border-t border-gray-200">
-      {/* Bedrooms */}
       <div className="flex items-start gap-3">
         <Image
           src="/bed-double.svg"
@@ -34,7 +33,6 @@ export default function PropertyStats({
         </div>
       </div>
 
-      {/* Bathrooms */}
       <div className="flex items-start gap-3">
         <Image
           src="/bathtub.svg"
@@ -51,7 +49,6 @@ export default function PropertyStats({
         </div>
       </div>
 
-      {/* Area */}
       <div className="flex items-start gap-3">
         <Image
           src="/villa-icon.svg"

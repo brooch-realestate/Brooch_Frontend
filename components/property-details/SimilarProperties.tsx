@@ -37,7 +37,6 @@ export default function SimilarProperties({ properties }: SimilarPropertiesProps
             key={property.id}
             className="bg-white rounded-lg border border-gray-200 overflow-hidden hover:shadow-lg transition-shadow"
           >
-            {/* Property Image */}
             <div className="relative aspect-[4/3]">
               <Image
                 src={property.image}
@@ -46,14 +45,12 @@ export default function SimilarProperties({ properties }: SimilarPropertiesProps
                 className="object-cover"
               />
 
-              {/* Badges */}
               <div className="absolute top-3 left-3 flex gap-2">
                 <span className="px-2 py-1 bg-white text-gray-900 text-xs font-medium rounded">
                   {property.listingType}
                 </span>
               </div>
 
-              {/* Favorite Button */}
               <button className="absolute top-3 right-3 p-2 bg-white rounded-full hover:bg-gray-100 transition-colors">
                 <Image
                   src="/heart-icon.svg"
@@ -65,7 +62,6 @@ export default function SimilarProperties({ properties }: SimilarPropertiesProps
               </button>
             </div>
 
-            {/* Property Info */}
             <div className="p-4">
               <h4 className="font-semibold text-gray-900 mb-2 line-clamp-1">
                 {property.title}
@@ -75,7 +71,6 @@ export default function SimilarProperties({ properties }: SimilarPropertiesProps
                 {property.location}
               </p>
 
-              {/* Property Details */}
               <div className="flex items-center gap-4 mb-3 text-sm text-gray-600">
                 <div className="flex items-center gap-1">
                   <Image
@@ -109,14 +104,12 @@ export default function SimilarProperties({ properties }: SimilarPropertiesProps
                 </div>
               </div>
 
-              {/* Price */}
               <div className="flex items-center justify-between mb-3">
                 <p className="text-xl font-bold text-primary-500">
                   {formatPrice(property.price, property.currency)}
                 </p>
               </div>
 
-              {/* View Details Button */}
               <Link href={`/property-details/${property.id}`}>
                 <Button className="w-full bg-primary-500 hover:bg-primary-600 text-white font-semibold">
                   View Property Details

@@ -20,7 +20,6 @@ export default function InspectionSchedule({
         Inspection Detail
       </h2>
 
-      {/* Live Inspection */}
       <div className="mb-4">
         <p className="text-sm text-gray-600 mb-3">
           Live inspection only available on:
@@ -38,7 +37,6 @@ export default function InspectionSchedule({
         <p className="text-gray-700 font-medium">{time}</p>
       </div>
 
-      {/* Schedule Viewing Button */}
       <Button
         onClick={onSchedule}
         className="w-full bg-primary-500 hover:bg-primary-600 text-white font-semibold py-3 mt-2"
