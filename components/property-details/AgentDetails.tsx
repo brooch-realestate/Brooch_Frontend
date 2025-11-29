@@ -8,6 +8,7 @@ interface AgentDetailsProps {
   closedDeals: number;
   phone: string;
   email: string;
+  onSendMessage?: () => void;
 }
 
 export default function AgentDetails({
@@ -16,6 +17,7 @@ export default function AgentDetails({
   closedDeals,
   phone,
   email,
+  onSendMessage,
 }: AgentDetailsProps) {
   return (
     <div className="bg-white rounded-lg border border-gray-200 p-6 mt-6">
@@ -66,7 +68,10 @@ export default function AgentDetails({
         </p>
       </div>
 
-      <button className="w-full py-3 px-4 bg-white border-2 border-primary-500 text-primary-500 rounded-lg font-semibold hover:bg-primary-50 transition-colors">
+      <button 
+        onClick={onSendMessage}
+        className="w-full py-3 px-4 bg-white border-2 border-primary-500 text-primary-500 rounded-lg font-semibold hover:bg-primary-500 hover:text-white hover:shadow-lg transition-colors duration-200"
+      >
         Send a Message
       </button>
     </div>

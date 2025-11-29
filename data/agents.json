@@ -1,0 +1,26 @@
+[
+  {
+    "id": "agent-1",
+    "name": "Ade Johnson",
+    "image": "/Ade.png",
+    "closedDeals": 5,
+    "phone": "(+234) 801 123 4567",
+    "email": "adejohnson@brooch.com"
+  },
+  {
+    "id": "agent-2",
+    "name": "Chioma Nwankwo",
+    "image": "/Ade.png",
+    "closedDeals": 8,
+    "phone": "(+234) 802 234 5678",
+    "email": "chioma@brooch.com"
+  },
+  {
+    "id": "agent-3",
+    "name": "Tunde Bakare",
+    "image": "/Ade.png",
+    "closedDeals": 12,
+    "phone": "(+234) 803 345 6789",
+    "email": "tunde@brooch.com"
+  }
+]

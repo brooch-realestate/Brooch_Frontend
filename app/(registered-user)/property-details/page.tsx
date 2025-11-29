@@ -14,7 +14,9 @@ import InspectionSchedule from '@/components/property-details/InspectionSchedule
 import LocationMap from '@/components/property-details/LocationMap';
 import CustomerReviews from '@/components/property-details/CustomerReviews';
 import SimilarProperties from '@/components/property-details/SimilarProperties';
+import SendMessageModal from '@/components/property-details/SendMessageModal';
 import propertyDetailsData from '@/data/property-details.json';
+import agentsData from '@/data/agents.json';
 
 export default function PropertyDetailsPage() {
   const mockUser = {
@@ -23,8 +25,10 @@ export default function PropertyDetailsPage() {
   };
 
   const property = propertyDetailsData[0];
+  const agent = agentsData.find(a => a.id === property.agentId) || agentsData[0];
   
   const [isFavorite, setIsFavorite] = useState(false);
+  const [isMessageModalOpen, setIsMessageModalOpen] = useState(false);
 
   const handleShare = () => {
     console.log('Share property');
@@ -162,14 +166,13 @@ export default function PropertyDetailsPage() {
               />
 
               <AgentDetails
-              name="Ade Johnson"
-              image="/Ade.png"
-              closedDeals={5}
-              phone="(+234) 801 123 4567"
-              email="adejohnson@gmail.com"
-              />
-
-              <InspectionSchedule
+                name={agent.name}
+                image={agent.image}
+                closedDeals={agent.closedDeals}
+                phone={agent.phone}
+                email={agent.email}
+                onSendMessage={() => setIsMessageModalOpen(true)}
+              />              <InspectionSchedule
               days={property.inspection.days}
               time={property.inspection.time}
               onSchedule={handleScheduleViewing}
@@ -184,8 +187,21 @@ export default function PropertyDetailsPage() {
           </div>
 
           <SimilarProperties properties={similarProperties} />
-        </div> {/* Close border wrapper div */}
-      </div> {/* Close max-w-7xl container */}
+        </div>
+      </div>
+
+      <SendMessageModal
+        isOpen={isMessageModalOpen}
+        onClose={() => setIsMessageModalOpen(false)}
+        agent={{
+          name: agent.name,
+          image: agent.image,
+          closedDeals: agent.closedDeals,
+        }}
+        propertyId={property.id}
+        userFirstName={mockUser.name.split(' ')[0]}
+        userLastName={mockUser.name.split(' ')[1]}
+      />
 
       <Footer />
     </div>
