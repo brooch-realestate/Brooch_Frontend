@@ -2,7 +2,22 @@
 
 import Link from 'next/link';
 import Image from 'next/image';
-import { useState } from 'react';
+import { useState, useEffect, useRef } from 'react';
+import NotificationDropdown from '@/components/notifications/NotificationDropdown';
+import NotificationModal from '@/components/notifications/NotificationModal';
+import notificationsData from '@/data/notifications.json';
+
+interface Notification {
+  id: string;
+  type: string;
+  icon: string;
+  iconBgColor: string;
+  title: string;
+  date: string;
+  timestamp: string;
+  isRead: boolean;
+  link: string;
+}
 
 interface RegisteredNavbarProps {
   user: {
@@ -11,17 +26,75 @@ interface RegisteredNavbarProps {
     avatar?: string;
     initials?: string;
   };
-  notificationCount?: number;
   messageCount?: number;
 }
 
 export default function RegisteredNavbar({ 
   user, 
-  notificationCount = 0, 
   messageCount = 0 
 }: RegisteredNavbarProps) {
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
   const [isUserDropdownOpen, setIsUserDropdownOpen] = useState(false);
+  const [notifications, setNotifications] = useState<Notification[]>(notificationsData);
+  const [showDropdown, setShowDropdown] = useState(false);
+  const [showModal, setShowModal] = useState(false);
+  const dropdownRef = useRef<HTMLDivElement>(null);
+  const notificationRef = useRef<HTMLDivElement>(null);
+
+  const unreadCount = notifications.filter(n => !n.isRead).length;
+
+  // Close dropdown when clicking outside
+  useEffect(() => {
+    function handleClickOutside(event: MouseEvent) {
+      if (
+        dropdownRef.current &&
+        notificationRef.current &&
+        !dropdownRef.current.contains(event.target as Node) &&
+        !notificationRef.current.contains(event.target as Node)
+      ) {
+        setShowDropdown(false);
+      }
+    }
+
+    if (showDropdown) {
+      document.addEventListener('mousedown', handleClickOutside);
+    }
+
+    return () => {
+      document.removeEventListener('mousedown', handleClickOutside);
+    };
+  }, [showDropdown]);
+
+  const handleNotificationClick = () => {
+    setShowDropdown(false);
+    setShowModal(true);
+  };
+
+  const handleMarkAllAsRead = async () => {
+    try {
+      await fetch('/api/notifications/mark-all-read', {
+        method: 'POST',
+      });
+      
+      setNotifications(prev =>
+        prev.map(n => ({ ...n, isRead: true }))
+      );
+    } catch (error) {
+      console.error('Error marking notifications as read:', error);
+    }
+  };
+
+  const handleDeleteNotification = async (id: string) => {
+    try {
+      await fetch(`/api/notifications/${id}`, {
+        method: 'DELETE',
+      });
+      
+      setNotifications(prev => prev.filter(n => n.id !== id));
+    } catch (error) {
+      console.error('Error deleting notification:', error);
+    }
+  };
 
   // Generate initials from name if not provided
   const getInitials = () => {
@@ -87,22 +160,42 @@ export default function RegisteredNavbar({
           {/* Desktop Right Section - Icons & User */}
           <div className="hidden lg:flex items-center space-x-6">
             {/* Notifications Icon */}
-            <Link 
-              href="/notifications" 
-              className="relative p-2 hover:opacity-80 transition-opacity"
-              aria-label="Notifications"
+            <div 
+              ref={notificationRef}
+              className="relative"
+              onMouseEnter={() => setShowDropdown(true)}
+              onMouseLeave={() => setShowDropdown(false)}
             >
-              <Image 
-                src="/notification.svg" 
-                alt="Notifications" 
-                width={24} 
-                height={24}
-                className="w-6 h-6"
-              />
-              {notificationCount > 0 && (
-                <span className="absolute top-1 right-1 w-2 h-2 bg-red-500 rounded-full"></span>
+              <button
+                onClick={handleNotificationClick}
+                className="relative p-2 hover:opacity-80 transition-opacity"
+                aria-label="Notifications"
+              >
+                <Image 
+                  src="/notification.svg" 
+                  alt="Notifications" 
+                  width={24} 
+                  height={24}
+                  className="w-6 h-6"
+                />
+                {unreadCount > 0 && (
+                  <span className="absolute -top-1 -right-1 bg-primary-500 text-white text-xs font-bold px-1.5 py-0.5 rounded-full min-w-[20px] text-center">
+                    {unreadCount}
+                  </span>
+                )}
+              </button>
+
+              {/* Dropdown Preview */}
+              {showDropdown && (
+                <div ref={dropdownRef}>
+                  <NotificationDropdown
+                    notifications={notifications}
+                    unreadCount={unreadCount}
+                    onViewAll={handleNotificationClick}
+                  />
+                </div>
               )}
-            </Link>
+            </div>
 
             {/* Chat Icon */}
             <Link 
@@ -300,18 +393,20 @@ export default function RegisteredNavbar({
 
             {/* Quick Actions - Mobile */}
             <div className="pt-4 space-y-2 border-t border-gray-200">
-              <Link 
-                href="/notifications" 
-                className="flex items-center justify-between px-3 py-2 text-gray-700 hover:text-primary-500 hover:bg-gray-50 rounded-md font-medium transition-colors"
-                onClick={() => setIsMobileMenuOpen(false)}
+              <button
+                onClick={() => {
+                  setIsMobileMenuOpen(false);
+                  setShowModal(true);
+                }}
+                className="flex items-center justify-between w-full px-3 py-2 text-gray-700 hover:text-primary-500 hover:bg-gray-50 rounded-md font-medium transition-colors"
               >
                 <span>Notifications</span>
-                {notificationCount > 0 && (
-                  <span className="bg-red-500 text-white text-xs font-semibold px-2 py-1 rounded-full">
-                    {notificationCount}
+                {unreadCount > 0 && (
+                  <span className="bg-primary-500 text-white text-xs font-semibold px-2 py-1 rounded-full">
+                    {unreadCount}
                   </span>
                 )}
-              </Link>
+              </button>
               <Link 
                 href="/messages" 
                 className="flex items-center justify-between px-3 py-2 text-gray-700 hover:text-primary-500 hover:bg-gray-50 rounded-md font-medium transition-colors"
@@ -351,6 +446,16 @@ export default function RegisteredNavbar({
           </div>
         </div>
       )}
+
+      {/* Notification Modal */}
+      <NotificationModal
+        isOpen={showModal}
+        onClose={() => setShowModal(false)}
+        notifications={notifications}
+        unreadCount={unreadCount}
+        onMarkAllAsRead={handleMarkAllAsRead}
+        onDeleteNotification={handleDeleteNotification}
+      />
     </nav>
   );
 }

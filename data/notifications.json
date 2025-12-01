@@ -1,0 +1,57 @@
+[
+  {
+    "id": "notif-1",
+    "type": "message",
+    "icon": "/chat-purple.svg",
+    "iconBgColor": "bg-purple-100",
+    "title": "Brooch Realty sent you a new message about 3-Bedroom Apartment in Lekki.",
+    "date": "March 1, 2023",
+    "timestamp": "2023-03-01T10:30:00Z",
+    "isRead": false,
+    "link": "/messages?conversation=1"
+  },
+  {
+    "id": "notif-2",
+    "type": "approval",
+    "icon": "/checkmark-circle-01.svg",
+    "iconBgColor": "bg-teal-100",
+    "title": "Your property '2-Bedroom Flat in Abuja' has been approved and is now live.",
+    "date": "March 1, 2023",
+    "timestamp": "2023-03-01T09:15:00Z",
+    "isRead": false,
+    "link": "/properties/2"
+  },
+  {
+    "id": "notif-3",
+    "type": "price",
+    "icon": "/Currency.svg",
+    "iconBgColor": "bg-purple-100",
+    "title": "Price dropped for '4-Bedroom Duplex in Ajah' from ₦28M to ₦25M.",
+    "date": "March 1, 2023",
+    "timestamp": "2023-03-01T08:45:00Z",
+    "isRead": true,
+    "link": "/properties/3"
+  },
+  {
+    "id": "notif-4",
+    "type": "approval",
+    "icon": "/checkmark-circle-01.svg",
+    "iconBgColor": "bg-teal-100",
+    "title": "Your email has been successfully verified.",
+    "date": "March 1, 2023",
+    "timestamp": "2023-03-01T07:20:00Z",
+    "isRead": true,
+    "link": "/account"
+  },
+  {
+    "id": "notif-5",
+    "type": "message",
+    "icon": "/notification.svg",
+    "iconBgColor": "bg-yellow-100",
+    "title": "Brooch Realty sent you a new message about 3-Bedroom Apartment in Lekki.",
+    "date": "March 1, 2023",
+    "timestamp": "2023-03-01T06:10:00Z",
+    "isRead": true,
+    "link": "/messages?conversation=2"
+  }
+]
