@@ -17,15 +17,12 @@ export default function PropertyImageGallery({
   const [selectedImage, setSelectedImage] = useState(0);
   const [showAllImages, setShowAllImages] = useState(false);
 
-  // Show first 4 thumbnails
   const visibleThumbnails = images.slice(1, 5);
   const remainingCount = images.length - 5;
 
   return (
     <div className="mb-8">
-      {/* 2-Column Layout: 60% Main Image | 40% Thumbnails */}
       <div className="grid grid-cols-1 lg:grid-cols-[3fr_2fr] gap-4">
-        {/* Main Image - Left (60%) */}
         <div className="relative aspect-[4/3] rounded-lg overflow-hidden bg-gray-100">
           <Image
             src={images[selectedImage]}
@@ -35,7 +32,6 @@ export default function PropertyImageGallery({
             priority
           />
 
-          {/* Play Button Overlay (if video exists) */}
           {hasVideo && selectedImage === 0 && (
             <div className="absolute inset-0 flex items-center justify-center">
               <button
@@ -54,7 +50,6 @@ export default function PropertyImageGallery({
           )}
         </div>
 
-        {/* Thumbnails Grid - Right (40%) - 2x2 Grid */}
         <div className="grid grid-cols-2 grid-rows-2 gap-2 h-full">
           {visibleThumbnails.map((image, index) => {
             const actualIndex = index + 1;
@@ -79,7 +74,6 @@ export default function PropertyImageGallery({
                   className="object-cover"
                 />
 
-                {/* +X Overlay on last thumbnail */}
                 {isLast && (
                   <div className="absolute inset-0 bg-black/50 flex items-center justify-center">
                     <span className="text-white text-3xl font-bold">
@@ -93,11 +87,9 @@ export default function PropertyImageGallery({
         </div>
       </div>
 
-      {/* All Images Modal/Grid (if showAllImages is true) */}
       {showAllImages && (
         <div className="fixed inset-0 bg-black/90 z-50 overflow-y-auto">
           <div className="min-h-screen p-4">
-            {/* Close Button */}
             <button
               onClick={() => setShowAllImages(false)}
               className="fixed top-4 right-4 text-white hover:text-gray-300 text-4xl font-light"
@@ -105,7 +97,6 @@ export default function PropertyImageGallery({
               ×
             </button>
 
-            {/* All Images Grid */}
             <div className="max-w-7xl mx-auto py-12">
               <h2 className="text-white text-2xl font-bold mb-6">
                 All Images ({images.length})

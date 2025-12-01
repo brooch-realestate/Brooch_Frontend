@@ -38,11 +38,9 @@ export default function CustomerReviews({
     <div className="p-2 mt-6">
       <h3 className="text-2xl font-bold text-gray-900 mb-6">Customer Reviews</h3>
 
-      {/* Existing Reviews */}
       <div className="space-y-6 mb-8">
         {reviews.map((review) => (
           <div key={review.id} className="pb-6 border-b border-gray-200 last:border-0">
-            {/* User Info */}
             <div className="flex items-start gap-4 mb-3">
               <div className="w-12 h-12 rounded-full overflow-hidden bg-gray-200 flex-shrink-0">
                 <Image
@@ -60,7 +58,6 @@ export default function CustomerReviews({
                   <span className="text-sm text-gray-500">{review.date}</span>
                 </div>
 
-                {/* Rating Stars */}
                 <div className="flex items-center gap-1 mb-2">
                   {[...Array(5)].map((_, index) => (
                     <Image
@@ -76,7 +73,6 @@ export default function CustomerReviews({
                   ))}
                 </div>
 
-                {/* Comment */}
                 <p className="text-gray-600 text-sm leading-relaxed">
                   {review.comment}
                 </p>
@@ -86,11 +82,9 @@ export default function CustomerReviews({
         ))}
       </div>
 
-      {/* Add Review Form */}
       <div className="pt-6 border-t border-gray-200">
         <h4 className="font-semibold text-gray-900 mb-4">Leave a Review</h4>
 
-        {/* Rating Selection */}
         <div className="mb-4">
           <p className="text-sm text-gray-700 mb-2">Your Rating</p>
           <div className="flex items-center gap-2">
@@ -118,7 +112,6 @@ export default function CustomerReviews({
           </div>
         </div>
 
-        {/* Comment Textarea */}
         <div className="mb-4">
           <label className="block text-sm text-gray-700 mb-2">
             Your Review
@@ -132,7 +125,6 @@ export default function CustomerReviews({
           />
         </div>
 
-        {/* Submit Button */}
         <Button
           onClick={handleSubmit}
           disabled={newRating === 0 || !newComment.trim()}

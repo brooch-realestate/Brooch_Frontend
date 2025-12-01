@@ -71,7 +71,7 @@
       {
         "id": "r1",
         "userName": "John Doe",
-        "userImage": "/john-customer.jpg",
+        "userImage": "/Ade.png",
         "rating": 5,
         "date": "2 weeks ago",
         "comment": "Excellent property! The location is perfect and the amenities are top-notch. Highly recommend for families looking for a secure and comfortable home."
@@ -79,7 +79,7 @@
       {
         "id": "r2",
         "userName": "James Smith",
-        "userImage": "/james-customer2.jpg",
+        "userImage": "/Ade.png",
         "rating": 4,
         "date": "1 month ago",
         "comment": "Great property with modern finishes. The only downside is the traffic during rush hours, but overall it's a fantastic place to live."
@@ -145,7 +145,7 @@
       {
         "id": "r3",
         "userName": "Tunde Bakare",
-        "userImage": "/user-3.jpg",
+        "userImage": "/Ade.png",
         "rating": 5,
         "date": "1 week ago",
         "comment": "Absolutely stunning property! The smart home features are incredible and the location is unbeatable."
@@ -153,7 +153,7 @@
       {
         "id": "r4",
         "userName": "Fatima Hassan",
-        "userImage": "/user-4.jpg",
+        "userImage": "/Ade.png",
         "rating": 4,
         "date": "3 weeks ago",
         "comment": "Beautiful apartment with great amenities. Only wish it had more storage space."
@@ -220,7 +220,7 @@
       {
         "id": "r5",
         "userName": "Obi Nnamdi",
-        "userImage": "/user-5.jpg",
+        "userImage": "/Ade.png",
         "rating": 5,
         "date": "5 days ago",
         "comment": "This is the dream home! Everything is perfect from the location to the finishes. Worth every penny."
@@ -228,7 +228,7 @@
       {
         "id": "r6",
         "userName": "Amaka Eze",
-        "userImage": "/user-6.jpg",
+        "userImage": "/Ade.png",
         "rating": 5,
         "date": "2 weeks ago",
         "comment": "Absolutely gorgeous property. The views are spectacular and the amenities are world-class."
@@ -293,7 +293,7 @@
       {
         "id": "r7",
         "userName": "Ifeanyi Okonkwo",
-        "userImage": "/user-7.jpg",
+        "userImage": "/Ade.png",
         "rating": 4,
         "date": "1 month ago",
         "comment": "Nice property in a quiet neighborhood. Great value for money."
@@ -301,7 +301,7 @@
       {
         "id": "r8",
         "userName": "Grace Mensah",
-        "userImage": "/user-8.jpg",
+        "userImage": "/Ade.png",
         "rating": 4,
         "date": "6 weeks ago",
         "comment": "Lovely flat, well-maintained and the landlord is responsive."
@@ -368,7 +368,7 @@
       {
         "id": "r9",
         "userName": "Kemi Adesina",
-        "userImage": "/user-9.jpg",
+        "userImage": "/Ade.png",
         "rating": 5,
         "date": "3 days ago",
         "comment": "Beyond words! This penthouse redefines luxury living in Lagos. Absolutely worth it."
@@ -376,7 +376,7 @@
       {
         "id": "r10",
         "userName": "David Adeleke",
-        "userImage": "/user-10.jpg",
+        "userImage": "/Ade.png",
         "rating": 5,
         "date": "1 week ago",
         "comment": "The views alone are worth the price. Incredible property with unmatched amenities."

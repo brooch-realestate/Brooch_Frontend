@@ -31,21 +31,16 @@ export default function PropertyDetailsHeader({
 
   return (
     <div className="flex items-start justify-between mb-6">
-      {/* Left Section */}
       <div>
-        {/* Title */}
         <h1 className="text-3xl md:text-4xl font-bold text-gray-900 mb-3">
           {title}
         </h1>
 
-        {/* Category, Location, and Rating */}
         <div className="flex flex-wrap items-center gap-4">
-          {/* Category Badge */}
           <span className="px-3 py-1 bg-cyan-100 text-cyan-700 text-sm font-medium rounded">
             {category}
           </span>
 
-          {/* Location */}
           <div className="flex items-center gap-2 text-gray-600">
             <Image
               src="/location-04.svg"
@@ -59,7 +54,6 @@ export default function PropertyDetailsHeader({
             </span>
           </div>
 
-          {/* Rating */}
           <div className="flex items-center gap-2">
             <Image
               src="/star.svg"
@@ -78,9 +72,7 @@ export default function PropertyDetailsHeader({
         </div>
       </div>
 
-      {/* Right Section - Action Buttons */}
       <div className="flex items-center gap-3">
-        {/* Share Button */}
         <button
           onClick={onShare}
           className="p-2 hover:bg-gray-100 rounded-lg transition-colors"
@@ -95,7 +87,6 @@ export default function PropertyDetailsHeader({
           />
         </button>
 
-        {/* Favorite Button */}
         <button
           onClick={onToggleFavorite}
           className="p-2 hover:bg-gray-100 rounded-lg transition-colors"
@@ -114,7 +105,6 @@ export default function PropertyDetailsHeader({
           />
         </button>
 
-        {/* Options Menu */}
         <div className="relative">
           <button
             onClick={() => setShowOptionsMenu(!showOptionsMenu)}
@@ -130,7 +120,6 @@ export default function PropertyDetailsHeader({
             />
           </button>
 
-          {/* Dropdown Menu */}
           {showOptionsMenu && (
             <div className="absolute right-0 mt-2 w-48 bg-white rounded-lg shadow-lg border border-gray-200 py-2 z-10">
               <button className="w-full px-4 py-2 text-left text-sm text-gray-700 hover:bg-gray-50">
