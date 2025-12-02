@@ -153,7 +153,6 @@ export default function RegisteredUserRentPage() {
     <div className="min-h-screen bg-gray-50">
       <RegisteredNavbar 
         user={mockUser}
-        notificationCount={3}
         messageCount={5}
       />
       
