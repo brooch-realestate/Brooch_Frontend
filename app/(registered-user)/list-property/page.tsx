@@ -2,6 +2,8 @@
 
 import { useState, useEffect } from 'react';
 import { useRouter } from 'next/navigation';
+import { useAuth } from '@/lib/auth-context';
+import { apiClient } from '@/lib/api-client';
 import RegisteredNavbar from '@/components/registered-user/RegisteredNavbar';
 import Navbar from '@/components/landing/Navbar';
 import Footer from '@/components/landing/Footer';
@@ -73,23 +75,8 @@ interface FormData {
 
 export default function ListPropertyPage() {
   const router = useRouter();
+  const { user, isAuthenticated, isLoading } = useAuth();
   
-  // TODO: Replace with actual authentication check
-  // For now, we'll simulate with a state. In production, use Auth.js or similar
-  const [isAuthenticated, setIsAuthenticated] = useState(false);
-  const [isLoading, setIsLoading] = useState(true);
-
-  useEffect(() => {
-    // Simulate auth check - replace with real auth logic
-    const checkAuth = () => {
-      // Check if user is logged in (mock)
-      const userSession = localStorage.getItem('userSession');
-      setIsAuthenticated(!!userSession);
-      setIsLoading(false);
-    };
-    checkAuth();
-  }, []);
-
   const [formData, setFormData] = useState<FormData>({
     propertyTitle: '',
     propertyType: '',
@@ -208,47 +195,41 @@ export default function ListPropertyPage() {
         submitData.append('videos', file);
       });
 
-      const response = await fetch('/api/properties', {
-        method: 'POST',
-        body: submitData,
-      });
+      // Submit to backend using API client
+      await apiClient.post('/properties', submitData);
 
-      if (response.ok) {
-        // Clear draft from localStorage
-        localStorage.removeItem('propertyDraft');
-        
-        // Show success modal
-        setShowSuccessModal(true);
-        
-        // Reset form
-        setFormData({
-          propertyTitle: '',
-          propertyType: '',
-          propertyStatus: '',
-          price: '',
-          unitType: '',
-          address: '',
-          city: '',
-          state: '',
-          zipCode: '',
-          bedrooms: '',
-          bathrooms: '',
-          squareFeet: '',
-          description: '',
-          amenities: {
-            airConditioning: false,
-            garden: false,
-            swimmingPool: false,
-            securitySystem: false,
-            garage: false,
-            furnished: false,
-          },
-        });
-        setImages([]);
-        setVideos([]);
-      } else {
-        alert('Failed to submit property. Please try again.');
-      }
+      // Clear draft from localStorage
+      localStorage.removeItem('propertyDraft');
+      
+      // Show success modal
+      setShowSuccessModal(true);
+      
+      // Reset form
+      setFormData({
+        propertyTitle: '',
+        propertyType: '',
+        propertyStatus: '',
+        price: '',
+        unitType: '',
+        address: '',
+        city: '',
+        state: '',
+        zipCode: '',
+        bedrooms: '',
+        bathrooms: '',
+        squareFeet: '',
+        description: '',
+        amenities: {
+          airConditioning: false,
+          garden: false,
+          swimmingPool: false,
+          securitySystem: false,
+          garage: false,
+          furnished: false,
+        },
+      });
+      setImages([]);
+      setVideos([]);
     } catch (error) {
       console.error('Error submitting property:', error);
       alert('An error occurred. Please try again.');
@@ -272,8 +253,8 @@ export default function ListPropertyPage() {
   });
 
   const mockUser = {
-    name: 'John Doe',
-    email: 'john@example.com',
+    name: user?.name || 'User',
+    email: user?.email || '',
     avatar: '/Ade.png',
   };
 

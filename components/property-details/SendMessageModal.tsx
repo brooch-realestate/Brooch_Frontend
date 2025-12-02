@@ -2,6 +2,7 @@
 
 import { useState } from 'react';
 import Image from 'next/image';
+import { apiClient } from '@/lib/api-client';
 
 interface Agent {
   name: string;
@@ -43,30 +44,22 @@ export default function SendMessageModal({
     setIsSubmitting(true);
 
     try {
-      // TODO: Send to backend API
-      const response = await fetch('/api/messages', {
-        method: 'POST',
-        headers: {
-          'Content-Type': 'application/json',
-        },
-        body: JSON.stringify({
-          firstName,
-          lastName,
-          message,
-          propertyId,
-          agentName: agent.name,
-        }),
+      // Send to backend API using apiClient
+      await apiClient.post('/messages', {
+        firstName,
+        lastName,
+        message,
+        propertyId,
+        agentName: agent.name,
       });
 
-      if (response.ok) {
-        // Show success toast
-        showToast();
-        onClose();
-        // Reset form
-        setFirstName(userFirstName);
-        setLastName(userLastName);
-        setMessage(`Hello ${agent.name}, I would like to know more about this listing`);
-      }
+      // Show success toast
+      showToast();
+      onClose();
+      // Reset form
+      setFirstName(userFirstName);
+      setLastName(userLastName);
+      setMessage(`Hello ${agent.name}, I would like to know more about this listing`);
     } catch (error) {
       console.error('Failed to send message:', error);
     } finally {

@@ -3,6 +3,7 @@
 import Link from 'next/link';
 import Image from 'next/image';
 import { useState, useEffect, useRef } from 'react';
+import { apiClient } from '@/lib/api-client';
 import NotificationDropdown from '@/components/notifications/NotificationDropdown';
 import NotificationModal from '@/components/notifications/NotificationModal';
 import notificationsData from '@/data/notifications.json';
@@ -72,9 +73,7 @@ export default function RegisteredNavbar({
 
   const handleMarkAllAsRead = async () => {
     try {
-      await fetch('/api/notifications/mark-all-read', {
-        method: 'POST',
-      });
+      await apiClient.post('/notifications/mark-all-read');
       
       setNotifications(prev =>
         prev.map(n => ({ ...n, isRead: true }))
@@ -86,9 +85,7 @@ export default function RegisteredNavbar({
 
   const handleDeleteNotification = async (id: string) => {
     try {
-      await fetch(`/api/notifications/${id}`, {
-        method: 'DELETE',
-      });
+      await apiClient.delete(`/notifications/${id}`);
       
       setNotifications(prev => prev.filter(n => n.id !== id));
     } catch (error) {
