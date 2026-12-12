@@ -105,7 +105,7 @@ export default function ContactForm() {
               <img src="/mail-02.svg" alt="mail icon" width={24} height={24} />
             </div>
             <div>
-              <p className="text-base font-semibold text-gray-900 mb-1">demo@gmail.com</p>
+              <p className="text-base font-semibold text-gray-900 mb-1">support@example.com</p>
             </div>
           </div>
 

@@ -71,6 +71,10 @@ public/                     # Static assets (images, icons, SVGs)
 - **React 19** for UI components
 - **Namian Font** (Google Fonts) for typography
 
+## License
+
+This project is licensed under the [MIT License](./LICENSE).
+
 ## Learn More
 
 To learn more about Next.js, take a look at the following resources:
